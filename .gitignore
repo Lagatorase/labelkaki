@@ -8,4 +8,5 @@ CLAUDE.md
 .claude/
 experiments/**/data/
 experiments/**/out/
+experiments/**/browser/public/
 __pycache__/

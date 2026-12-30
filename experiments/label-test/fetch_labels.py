@@ -6,6 +6,7 @@ Step 1 reads export rows from stdin and keeps the ones I can use:
 Step 2 draws the sample and downloads the photos:
   python fetch_labels.py photos
 """
+import io
 import json
 import random
 import re
@@ -15,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
+from PIL import Image, ImageOps
 
 DATA = Path(__file__).parent / "data"
 SEED = 20261231
@@ -46,19 +48,49 @@ def filter_rows():
     print("usable products", counts)
 
 
-def download(item):
-    path = DATA / "photos" / f"{item['id']}.jpg"
+def get(url):
     for wait in (0, 3, 8):
-        if path.exists():
-            return True
         time.sleep(wait)
         try:
-            r = requests.get(item["url"], headers={"User-Agent": "LabelReaderTest/0.1"}, timeout=60)
-            if r.ok and r.content[:2] == b"\xff\xd8":
-                path.write_bytes(r.content)
+            r = requests.get(url, headers={"User-Agent": "LabelReaderTest/0.1"}, timeout=40)
+            if r.ok:
+                return r
         except requests.RequestException:
             pass
-    return path.exists()
+    return None
+
+
+def download(item):
+    """Rebuild the ingredients photo from the original in the project's public bulk store."""
+    path = DATA / "photos" / f"{item['id']}.jpg"
+    if path.exists():
+        return True
+    started = time.time()
+    code = item["id"][3:]
+    info = get(f"https://world.openfoodfacts.org/api/v2/product/{code}?fields=code,images")
+    crop = info and info.json().get("product", {}).get("images", {}).get(f"ingredients_{item['lang']}")
+    if not crop:
+        return False
+    c = code.zfill(13)
+    raw = get(f"https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/{c[:3]}/{c[3:6]}/{c[6:9]}/{c[9:]}/{crop['imgid']}.jpg")
+    if raw is None:
+        return False
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw.content))).convert("RGB")
+    angle = float(crop.get("angle") or 0)
+    if angle:
+        im = im.rotate(-angle, expand=True)
+    x1, y1, x2, y2 = (float(crop.get(k) or 0) for k in ("x1", "y1", "x2", "y2"))
+    if x2 > x1 >= 0 and y2 > y1 >= 0:
+        # crop corners are given for a 400 px preview, or for the full photo
+        k = max(im.size) / 400 if str(crop.get("coordinates_image_size", "400")) == "400" else 1
+        im = im.crop((round(x1 * k), round(y1 * k), round(x2 * k), round(y2 * k)))
+    want = crop["sizes"]["full"]
+    if abs(im.width / im.height - want["w"] / want["h"]) > 0.05 * want["w"] / want["h"]:
+        print("shape differs, skipped", item["id"], im.size, want)
+        return False
+    im.save(path, quality=95)
+    time.sleep(max(0, 3 - (time.time() - started)))  # stays under 100 product lookups a minute
+    return True
 
 
 def photos():
