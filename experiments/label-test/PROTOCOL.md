@@ -68,3 +68,4 @@ Chosen on the 20 development photos only:
 ## Changes after the first run
 
 None.
+- After the one test run (31 December 2026) the allowed characters were extended with nutrition words. The result that counts is the first run. See `RESULTS.md`.

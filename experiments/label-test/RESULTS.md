@@ -15,6 +15,23 @@
 - Every ingredient was right on 89 of the 157 clear photos.
 - Time in a real browser on a laptop (Chromium, 4 processor threads, no graphics card), for all 210 photos: middle 2.0 s, 95th percentile 4.7 s, slowest 5.8 s, after a one-time model download. Phones will be slower and were not measured.
 
+## After the test: the finished list
+
+The pass mark was about reading. What people see is the list after splitting, which I measured later with `scripts/eval_parser.mjs`. A name counts only when it is split out exactly, with no wrong character. The clear photos were halved: I looked at mistakes in one half (77 photos) to improve the splitting, and only counted the other half (80 photos).
+
+| Half not used for tuning | Photos | Ingredients listed exactly | Entries shown that are right |
+|---|---|---|---|
+| Japanese | 17 | 92.4% | 88.5% |
+| Chinese | 22 | 87.8% | 81.9% |
+| English | 23 | 90.3% | 85.2% |
+| Korean | 18 | 66.5% | 79.4% |
+
+These photos were already part of the reading test, so this is not a completely fresh set.
+
+## After the test: the version on the site
+
+The reader may only output characters it has been given for each language. The first list came from ingredient names, so it lacked 飽 and others needed for nutrition tables. I added those and read all 210 photos again to check that nothing broke. Reading came out at 94.2% overall (Chinese 96.4%, the others unchanged). The site quotes the first, lower result.
+
 ## Limits of this test
 
 - The answers were written by Claude looking at each photo, not by a person. Claude did not see the reader's output while doing it. 12 random answers were looked at a second time by Claude and all agreed.

@@ -58,4 +58,4 @@
 - [ ] Tests: unknown event rejected, long text cut, other sites rejected, nothing personal stored.
 
 ### Task 7: Launch
-- [ ] Real browser check of the whole flow, review by a fresh reader, README with honest results, GitHub, Cloudflare, launch posts, interview walkthrough, vault notes.
+- [ ] Real browser check of the whole flow, review by a fresh reader, README with honest results, GitHub, Cloudflare.
