@@ -15,11 +15,19 @@ const pairs = (groups) => new Set(groups.flatMap((g) => [...g].flatMap((a) => [.
 const CJK = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
 const FIXED = /[0-9A-Z]/; // numbers and chemical letters change the meaning, so they are never touched
 
+// a Korean letter block has up to three parts, one wrong part is a near miss (팔 for 팜)
+function hangul(a, b) {
+  const x = a.charCodeAt(0) - 0xac00, y = b.charCodeAt(0) - 0xac00;
+  if (x < 0 || y < 0 || x > 11171 || y > 11171) return 1;
+  const wrong = (Math.floor(x / 588) !== Math.floor(y / 588)) + (Math.floor((x % 588) / 28) !== Math.floor((y % 588) / 28)) + (x % 28 !== y % 28);
+  return wrong === 1 ? 0.45 : 1;
+}
+
 function cost(a, b, same) {
   if (a === b) return 0;
   if (same.has(a + b)) return 0.25;
   if (FIXED.test(a) || FIXED.test(b)) return 9;
-  return 1;
+  return hangul(a, b);
 }
 
 function distance(a, b, latin, same) {
@@ -40,6 +48,8 @@ function distance(a, b, latin, same) {
   return prev[b.length];
 }
 
+const BREAK = "\u0001";
+
 export function makeCorrector(words, lang) {
   const latin = lang === "en";
   // Japanese uses its own forms of some characters, Chinese keeps whatever is printed
@@ -59,7 +69,7 @@ export function makeCorrector(words, lang) {
     const t = latin ? raw.toLowerCase() : raw;
     if (t.length < 2 || known.has(t)) return raw;
     // short names may only change lookalikes, long names may also have one wrong character
-    const limit = t.length < (latin ? 7 : 6) ? 0.5 : 1.25;
+    const limit = t.length < 3 ? 0.3 : t.length < (latin ? 7 : 6) ? 0.5 : 1.25;
     let best = null, tie = false;
     for (const n of latin ? [t.length - 1, t.length, t.length + 1] : [t.length]) {
       for (const w of byLength.get(n) || []) {
@@ -84,16 +94,31 @@ export function makeCorrector(words, lang) {
     return out;
   }
 
+  const SEP = latin ? ", " : "、";
+  const tidy = (t) => (CJK.test(t) ? t.replace(/\s+/g, "") : t.replace(/\s+/g, " ")).trim();
+
+  // corrects one name, keeping an amount such as 10% after it
+  function fixName(part) {
+    const t = tidy(part), amount = t.match(/^(.*?\D)(\s*\d+(?:\.\d+)?\s*%)$/);
+    const core = amount ? amount[1].trim() : t, done = fixOne(core);
+    return { text: done + (amount ? amount[2] : ""), known: known.has(latin ? done.toLowerCase() : done) };
+  }
+
+  // BREAK marks where a new line started: the name may carry on, or a comma was too faint to read
+  function fixPart(part) {
+    if (!part.includes(BREAK)) return fixName(part).text;
+    const bits = part.split(BREAK), whole = fixName(bits.join(latin ? " " : ""));
+    if (whole.known) return whole.text;
+    for (let i = 1; i < bits.length; i++) {
+      const left = bits.slice(0, i).join(BREAK), right = bits.slice(i).join(BREAK);
+      if (fixName(left.replaceAll(BREAK, latin ? " " : "")).known || fixName(right.replaceAll(BREAK, latin ? " " : "")).known) return fixPart(left) + SEP + fixPart(right);
+    }
+    return whole.text;
+  }
+
   return function correct(lines) {
-    // names often continue on the next line, so join first and then split into names
-    const text = lines.join(latin ? " " : "").normalize("NFKC");
-    const done = text.split(/([、,，;；:：/()（）\[\]【】{}<>。.*•・·]+)/).map((part, i) => {
-      if (i % 2) return part;
-      const lead = part.match(/^\s*/)[0], tail = part.match(/\s*$/)[0];
-      const amount = part.trim().match(/^(.*?)(\s*\d+(?:\.\d+)?\s*%?)$/);
-      const core = amount && amount[1] ? amount[1] : part.trim();
-      return lead + fixOne(latin || !CJK.test(core) ? core : core.replace(/\s+/g, "")) + (amount && amount[1] ? amount[2] : "") + tail;
-    }).join("");
-    return latin ? done : fixInside(done);
+    const text = lines.map((l) => l.normalize("NFKC")).join(BREAK);
+    const done = text.split(/([、,，;；:：/()（）\[\]【】{}<>。*•・·]+|\.(?!\d))/).map((part, i) => (i % 2 ? part.replaceAll(BREAK, "") + (latin ? " " : "") : part.replaceAll(BREAK, "").trim() ? fixPart(part) : "")).join("");
+    return (latin ? done.replace(/ +([,.;:)\]])/g, "$1") : fixInside(done)).trim();
   };
 }

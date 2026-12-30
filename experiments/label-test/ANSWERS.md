@@ -16,3 +16,11 @@ Splitting rules:
 For photos that are not clear, list what can be read with certainty. An empty list is fine.
 
 The typed text in `data/sample.json` came from volunteers and is often wrong. Use it only as a hint of where to look. The photo decides.
+
+Cases that came up while checking, applied to every language:
+
+- その他, 其他, 기타 and "other" are not ingredients, leave them out.
+- アミノ酸等 after 調味料 is its own entry.
+- Handling notes such as 分別生産流通管理済み, and source notes such as 鶏肉由来, are left out.
+- Headings of a sub-part, such as a sachet name, are left out, but what is inside it is listed.
+- Older and newer forms of the same character, such as 麹 and 麴, count as equal.

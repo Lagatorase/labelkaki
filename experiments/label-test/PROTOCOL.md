@@ -53,6 +53,18 @@ Each language is also reported on its own. If the overall mark passes but one la
 
 Photos are rebuilt from the originals in the Open Food Facts public store using their saved crop, because the normal photo server was too slow.
 
+The sample was made larger before any test photo was read, continuing down the same random order, because many products had no ingredients photo.
+
+## Settings fixed before the test run
+
+Chosen on the 20 development photos only:
+
+- Reader: `browser/reader.js`, photo scaled to 1600 px to find lines, heat map cut-off 0.3, line height 2.5 times the detected core, readings under 0.4 confidence dropped.
+- Correction: `browser/correct.js` with the word and character lists built from products that are not in the photos.
+- Score on development photos after correction: 95.2% (14 clear photos, too few to say much).
+- Test photos: 210, of which 157 were judged clear before any reading (36 Japanese, 32 Korean, 44 Chinese, 45 English).
+- 12 random answers were looked at a second time and all agreed with the photo.
+
 ## Changes after the first run
 
 None.

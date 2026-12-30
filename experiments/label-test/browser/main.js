@@ -1,5 +1,6 @@
 import { PaddleOCR } from "@paddleocr/paddleocr-js";
 import { read } from "./prepare.js";
+import { allScales } from "./bench-scales.js";
 
 // ?split=dev&size=1600&langs=ja,ko&straighten=1&tag=name
 const q = new URLSearchParams(location.search);
@@ -30,6 +31,11 @@ for (const lang of (q.get("langs") || "ja,ko,zh,en").split(",")) {
   for (const id of mine) {
     const blob = await (await fetch(`/photos/${id}.jpg`)).blob();
     t = performance.now();
+    if (q.get("scales")) {
+      out[id] = await allScales(ocr, blob, q.get("scales").split(",").map(Number), (q.get("threshes") || "0.3,0.7").split(",").map(Number), id);
+      log(`${id} ${((performance.now() - t) / 1000).toFixed(1)}s`);
+      continue;
+    }
     try {
       const r = await read(ocr, blob, opts);
       out[id] = { lines: r.items.map((x) => x.text), polys: r.items.map((x) => x.poly), angle: r.angle, seconds: +((performance.now() - t) / 1000).toFixed(2) };

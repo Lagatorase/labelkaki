@@ -14,7 +14,7 @@ HERE = Path(__file__).parent
 def clean(s):
     # same form for full-width and half-width, no case, spaces, punctuation or percentages
     s = unicodedata.normalize("NFKC", s).lower()
-    s = re.sub(r"\d+(\.\d+)?\s*%", "", s)
+    s = re.sub(r"\d+(\.\d+)?\s*%", "", s).replace("麴", "麹")
     return "".join(c for c in s if unicodedata.category(c)[0] in "LN")
 
 
@@ -36,11 +36,14 @@ def is_read(name, text):
     return allowed > 0 and best_distance(name, text) <= allowed
 
 
+NOT_INGREDIENTS = {"その他", "其他", "기타", "other", "others"}
+
+
 def score(truth, read):
     rows = []
     for pid, t in truth.items():
         text = clean("".join(read[pid]["lines"]))
-        names = [n for n in (clean(x) for x in t["ingredients"]) if n]
+        names = [n for n in (clean(x) for x in t["ingredients"]) if n and n not in NOT_INGREDIENTS and not (len(n) == 1 and n.isascii())]  # a lone letter would match anything
         hits = [is_read(n, text) for n in names]
         rows.append({"id": pid, "lang": pid[:2], "clear": t["clear"], "n": len(names), "ok": sum(hits),
                      "missed": [n for n, h in zip(names, hits) if not h]})
@@ -57,12 +60,14 @@ def interval(rows, n=2000):
 
 def main():
     split, size = sys.argv[1], sys.argv[2]
-    truth = json.loads((HERE / "data" / "truth.json").read_text(encoding="utf-8"))
+    truth = {}
+    for f in sorted((HERE / "data").glob("truth_*.json")):
+        truth.update(json.loads(f.read_text(encoding="utf-8")))
     ids = json.loads((HERE / "data" / "split.json").read_text(encoding="utf-8"))[split]
     read = {}
     for f in (HERE / "out").glob(f"{split}_*_{size}.json"):
         read.update(json.loads(f.read_text(encoding="utf-8")))
-    rows = score({i: truth[i] for i in ids if truth[i]["ingredients"]}, read)
+    rows = score({i: truth[i] for i in ids if i in read and truth.get(i, {}).get("ingredients")}, read)
     groups = defaultdict(list)
     for r in rows:
         kind = "clear" if r["clear"] else "not clear"

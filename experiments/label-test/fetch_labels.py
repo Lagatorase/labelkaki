@@ -20,7 +20,7 @@ from PIL import Image, ImageOps
 
 DATA = Path(__file__).parent / "data"
 SEED = 20261231
-PER_LANG = 45  # more than I need, because some photos will not be clear
+PER_LANG = {"ja": 45, "ko": 71, "zh": 100, "en": 90}  # more than I need, because some photos are missing or not clear
 
 # column positions in the export, checked against its header on 31 Dec 2026
 CODE, NAME, COUNTRIES, TEXT, PHOTO = 0, 10, 40, 42, 84
@@ -70,6 +70,7 @@ def download(item):
     info = get(f"https://world.openfoodfacts.org/api/v2/product/{code}?fields=code,images")
     crop = info and info.json().get("product", {}).get("images", {}).get(f"ingredients_{item['lang']}")
     if not crop:
+        time.sleep(max(0, 3 - (time.time() - started)))
         return False
     c = code.zfill(13)
     raw = get(f"https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/{c[:3]}/{c[3:6]}/{c[6:9]}/{c[9:]}/{crop['imgid']}.jpg")
@@ -100,7 +101,7 @@ def photos():
     for lang in ("ja", "ko", "zh", "en"):
         items = sorted((p for p in pool if p["lang"] == lang), key=lambda p: p["id"])
         random.Random(f"{SEED}-{lang}").shuffle(items)
-        items = items[:PER_LANG]
+        items = items[:PER_LANG[lang]]
         with ThreadPoolExecutor(4) as ex:
             ok = list(ex.map(download, items))
         got = [i for i, good in zip(items, ok) if good]

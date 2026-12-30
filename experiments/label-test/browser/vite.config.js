@@ -16,6 +16,10 @@ const bench = {
         fs.mkdirSync(path.join(root, "out"), { recursive: true });
         return req.pipe(fs.createWriteStream(path.join(root, "out", name + ".json"))).on("finish", () => res.end("ok"));
       }
+      if (kind === "flat" && req.method === "POST") {
+        fs.mkdirSync(path.join(root, "out/flat"), { recursive: true });
+        return req.pipe(fs.createWriteStream(path.join(root, "out/flat", name))).on("finish", () => res.end("ok"));
+      }
       next();
     });
   },
@@ -27,5 +31,5 @@ export default {
   optimizeDeps: { exclude: ["@paddleocr/paddleocr-js"], include: ["@paddleocr/paddleocr-js > clipper-lib", "@paddleocr/paddleocr-js > js-yaml", "@paddleocr/paddleocr-js > @techstark/opencv-js", "onnxruntime-web"] },
   worker: { format: "es" },
   // these two headers let the browser use several processor threads
-  server: { port: 5199, strictPort: true, headers: { "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp" } },
+  server: { hmr: false, port: 5199, strictPort: true, headers: { "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp" } },
 };
