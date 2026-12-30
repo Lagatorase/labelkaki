@@ -1,0 +1,620 @@
+sugar	Sugar		food
+water	Water		food
+salt	Salt		food
+citric acid	Citric acid	E330	additive
+wheat flour	Wheat flour		food
+sucrose	Sucrose (table sugar)		food
+vegetable oil	Vegetable oil		food
+milk	Milk		food
+palm oil	Palm oil		food
+maltodextrin	Maltodextrin		food
+emulsifier	Emulsifier	G-EMULSIFIER	additive
+acidity regulator	Acidity regulator	G-ACIDITY	additive
+ascorbic acid	Ascorbic acid (vitamin C)	E300	additive
+flavouring	Flavouring	G-FLAVOUR	additive
+sodium bicarbonate	Bicarbonate of soda	E500	additive
+sodium citrate	Sodium citrate	E331	additive
+glycerin	Glycerine	E422	additive
+flavourings	Flavourings	G-FLAVOUR	additive
+emulsifiers	Emulsifiers	G-EMULSIFIER	additive
+butylene glycol			bad
+sucralose	Sucralose	E955	sweetener
+wheat	Wheat		food
+glucose syrup	Glucose syrup		food
+garlic	Garlic		food
+palm	Palm		food
+yeast extract	Yeast extract		food
+flavoring	Flavouring	G-FLAVOUR	additive
+calcium carbonate	Calcium carbonate	E170	additive
+xanthan gum	Xanthan gum	E415	additive
+cocoa powder	Cocoa powder		food
+sodium benzoate	Sodium benzoate	E211	additive
+niacinamide	Niacinamide (vitamin B3)		nutrient
+2-hexanediol			bad
+onion	Onion		food
+milk solids	Milk solids		food
+skimmed milk powder	Skimmed milk powder		food
+vitamin c	Vitamin C		nutrient
+stabiliser	Stabiliser	G-STABILISER	additive
+sodium chloride	Salt		food
+butter	Butter		food
+spices	Spices		food
+fragrance			bad
+phenoxyethanol			bad
+ethylhexylglycerin			bad
+disodium edta	Disodium EDTA	E386	additive
+carbonated water	Carbonated water		food
+yeast	Yeast		food
+vitamin b1	Vitamin B1 (thiamine)		nutrient
+vitamin b3	Vitamin B3 (niacin)		nutrient
+dextrose	Dextrose (glucose)		food
+riboflavin	Riboflavin (vitamin B2)		nutrient
+niacin	Niacin (vitamin B3)		nutrient
+potassium sorbate	Potassium sorbate	E202	additive
+glucose	Glucose		food
+tocopherol	Tocopherol (vitamin E)	E307	additive
+cocoa butter	Cocoa butter		food
+preservative	Preservative	G-PRESERVATIVE	additive
+aqua	Water		food
+stabilisers	Stabilisers	G-STABILISER	additive
+corn starch	Corn starch		food
+whey powder	Whey powder		food
+fructose	Fructose		food
+flavour enhancer	Flavour enhancer	G-ENHANCER	additive
+soy	Soya		food
+iron	Iron		nutrient
+propanediol			bad
+antioxidant	Antioxidant	G-ANTIOXIDANT	additive
+soybean	Soya bean		food
+ii			bad
+vitamin b2	Vitamin B2 (riboflavin)		nutrient
+calcium propionate	Calcium propionate	E282	additive
+thickener	Thickener	G-THICKENER	additive
+cocoa mass	Cocoa mass		food
+soy lecithin	Soya lecithin	E322	additive
+cream	Cream		food
+colour	Colour	G-COLOUR	additive
+sodium caseinate	Sodium caseinate (milk protein)		food
+honey	Honey		food
+lactose	Lactose (milk sugar)		food
+vegetable fat	Vegetable fat		food
+sorbitol	Sorbitol	E420	sweetener
+sodium hyaluronate	Sodium hyaluronate		additive
+corn	Corn		food
+wheat_ flour	Wheat flour		food
+allantoin			bad
+sunflower oil	Sunflower oil		food
+vitamin e	Vitamin E		nutrient
+tapioca starch	Tapioca starch		food
+capric triglyceride			bad
+folic acid	Folic acid (vitamin B9)		nutrient
+raising agents	Raising agents	G-RAISING	additive
+lecithin	Lecithin	E322	additive
+baker's yeast	Baker's yeast		food
+caprylic			bad
+onion powder	Onion powder		food
+colouring	Colouring	G-COLOUR	additive
+whole milk powder	Whole milk powder		food
+modified starch	Modified starch		additive
+monosodium glutamate	Monosodium glutamate (MSG)	E621	additive
+caffeine	Caffeine		additive
+starch	Starch		food
+egg	Egg		food
+lactic acid	Lactic acid	E270	additive
+titanium dioxide	Titanium dioxide (white colour)	E171	additive
+tocopheryl acetate	Vitamin E acetate		nutrient
+dipropylene glycol			bad
+hydrogenated lecithin			bad
+cane sugar	Cane sugar		food
+thiamine	Thiamine (vitamin B1)		nutrient
+peanuts	Peanuts		food
+canola oil	Canola oil (rapeseed oil)		food
+turmeric	Turmeric		food
+potato starch	Potato starch		food
+anticaking agent	Anti-caking agent	G-ANTICAKING	additive
+palm olein	Palm olein (liquid palm oil)		food
+acidity regulators	Acidity regulators	G-ACIDITY	additive
+caprylyl glycol			bad
+panthenol	Panthenol (provitamin B5)		nutrient
+silicon dioxide	Silicon dioxide (silica)	E551	additive
+calcium sulphate	Calcium sulphate	E516	additive
+vinegar	Vinegar		food
+ammonium bicarbonate	Ammonium bicarbonate	E503	additive
+soy sauce	Soy sauce		food
+propylene glycol	Propylene glycol	E1520	additive
+ceramide np			bad
+raising agent	Raising agent	G-RAISING	additive
+seasoning	Seasoning		food
+flavour enhancers	Flavour enhancers	G-ENHANCER	additive
+vitamins	Vitamins		nutrient
+vitamin d3	Vitamin D3		nutrient
+vitamin b6	Vitamin B6		nutrient
+soya lecithin	Soya lecithin	E322	additive
+sweetener	Sweetener	G-SWEETENER	sweetener
+dimethicone	Dimethylpolysiloxane (anti-foaming agent)	E900	additive
+carbomer			bad
+arginine	Arginine (amino acid)		nutrient
+glyceryl stearate	Glyceryl stearate (emulsifier)	E471	additive
+malic acid	Malic acid	E296	additive
+gluten	Gluten		food
+soybean oil	Soya bean oil		food
+wheat gluten	Wheat gluten		food
+permitted flavouring	Permitted flavouring	G-FLAVOUR	additive
+coloring	Colouring	G-COLOUR	additive
+sesame	Sesame		food
+natural flavour	Natural flavouring	G-FLAVOUR	additive
+rice	Rice		food
+shea	Shea		food
+milk fat	Milk fat		food
+malt extract	Malt extract		food
+amylase	Amylase (enzyme)	E1100	additive
+stabilizer	Stabiliser	G-STABILISER	additive
+vanillin	Vanillin (vanilla flavouring)		additive
+rapeseed oil	Rapeseed oil		food
+linalool	Linalool (flavouring substance)		additive
+silica	Silica (silicon dioxide)	E551	additive
+contains	Contains		note
+milk powder	Milk powder		food
+skim milk powder	Skimmed milk powder		food
+vegetable shortening	Vegetable shortening		food
+caramel	Caramel		food
+ginger	Ginger		food
+cow's milk	Cow's milk		food
+eggs	Eggs		food
+extract			bad
+parfum			bad
+sorbitan isostearate			bad
+almonds	Almonds		food
+garlic powder	Garlic powder		food
+pepper	Pepper		food
+fish	Fish		food
+bht	BHT (antioxidant)	E321	additive
+adenosine			bad
+acrylates			bad
+fruit extract	Fruit extract		food
+squalane			bad
+lemon juice	Lemon juice		food
+soya	Soya		food
+calcium	Calcium		nutrient
+sunflower	Sunflower		food
+coconut oil	Coconut oil		food
+vitamin a	Vitamin A		nutrient
+hemicellulase	Hemicellulase (enzyme)		additive
+black pepper	Black pepper		food
+chilli	Chilli		food
+carrageenan	Carrageenan	E407	additive
+potassium chloride	Potassium chloride	E508	additive
+iii			bad
+potato	Potato		food
+hydroxyacetophenone			bad
+pentylene glycol			bad
+seed oil			bad
+ferric phosphate	Ferric phosphate (iron)		nutrient
+milk protein	Milk protein		food
+barley	Barley		food
+stabilizers	Stabilisers	G-STABILISER	additive
+acesulfame k	Acesulfame K	E950	sweetener
+sodium hydroxide	Sodium hydroxide	E524	additive
+betaine	Betaine		additive
+cetearyl alcohol			bad
+potatoes	Potatoes		food
+cellulose gum	Cellulose gum	E466	additive
+milk chocolate	Milk chocolate		food
+guar gum	Guar gum	E412	additive
+dextrin	Dextrin		food
+lipase	Lipase (enzyme)	E1104	additive
+calcium phosphate	Calcium phosphate	E341	additive
+corn flour	Corn flour		food
+natural flavours	Natural flavourings	G-FLAVOUR	additive
+b2	Vitamin B2 (riboflavin)		nutrient
+ingredients	Ingredients		note
+erythritol	Erythritol	E968	sweetener
+dipotassium glycyrrhizate			bad
+tartrazine	Tartrazine (yellow colour)	E102	additive
+contains milk	Contains milk		note
+coconut	Coconut		food
+iodized salt	Iodised salt		food
+alcohol	Alcohol		food
+soy sauce powder	Soy sauce powder		food
+palm fat	Palm fat		food
+b6	Vitamin B6		nutrient
+potassium phosphate	Potassium phosphate	E340	additive
+chicken	Chicken		food
+creamer	Creamer		food
+full cream milk powder	Full cream milk powder		food
+menthol	Menthol (mint flavouring)		additive
+oil	Oil		food
+limonene	Limonene (citrus flavouring substance)		additive
+tromethamine			bad
+leaf extract			bad
+cetyl alcohol			bad
+pyridoxine hydrochloride	Vitamin B6 (pyridoxine hydrochloride)		nutrient
+rice flour	Rice flour		food
+hazelnuts	Hazelnuts		food
+apple	Apple		food
+allergen information	Allergen information		note
+dough conditioner	Dough conditioner		additive
+tartaric acid	Tartaric acid	E334	additive
+taurine	Taurine		nutrient
+flavours	Flavourings	G-FLAVOUR	additive
+pectin	Pectin	E440	additive
+coffee	Coffee		food
+hydrolyzed hyaluronic acid			bad
+spice	Spice		food
+paprika	Paprika		food
+monosodium l-glutamate	Monosodium glutamate (MSG)	E621	additive
+white sugar	White sugar		food
+purified water	Purified water		food
+potassium carbonate	Potassium carbonate	E501	additive
+vacuum dried salt	Vacuum dried salt		food
+unbleached	Unbleached		note
+minerals	Minerals		nutrient
+b3	Vitamin B3 (niacin)		nutrient
+natural flavouring	Natural flavouring	G-FLAVOUR	additive
+coconut milk	Coconut milk		food
+sea salt	Sea salt		food
+acesulfame-k	Acesulfame K	E950	sweetener
+margarine	Margarine		food
+cheese	Cheese		food
+eau	Water		food
+centella asiatica extract			bad
+xylitol	Xylitol	E967	sweetener
+iron oxides	Iron oxides (colour)	E172	additive
+vitamin a palmitate	Vitamin A palmitate		nutrient
+vegetable oils	Vegetable oils		food
+cinnamon	Cinnamon		food
+phosphoric acid	Phosphoric acid	E338	additive
+natural colouring	Natural colouring	G-COLOUR	additive
+common salt	Salt		food
+humectant	Humectant (keeps food moist)		additive
+gula	Sugar		food
+chili	Chilli		food
+oats	Oats		food
+leaf			bad
+camellia sinensis leaf extract	Tea leaf extract		food
+reduced iron	Reduced iron		nutrient
+carnauba wax	Carnauba wax	E903	additive
+barley malt extract	Barley malt extract		food
+almond	Almond		food
+cabbage	Cabbage		food
+carrot	Carrot		food
+oat	Oat		food
+rapeseed	Rapeseed		food
+disodium 5'-ribonucleotide	Disodium ribonucleotides (flavour enhancer)	E635	additive
+soybeans	Soya beans		food
+lodized salt			bad
+wheat starch	Wheat starch		food
+vital wheat gluten	Wheat gluten		food
+non-dairy creamer	Non-dairy creamer		food
+inulin	Inulin (plant fibre)		food
+tricalcium phosphate	Tricalcium phosphate	E341	additive
+milk_ solids	Milk solids		food
+flavour	Flavouring	G-FLAVOUR	additive
+starter culture	Starter culture		food
+polydextrose	Polydextrose	E1200	additive
+fresh milk	Fresh milk		food
+freshly brewed black tea	Freshly brewed black tea		food
+preservatives	Preservatives	G-PRESERVATIVE	additive
+enzyme	Enzyme	G-ENZYME	additive
+tree nuts	Tree nuts		food
+root extract			bad
+hydrogenated polyisobutene			bad
+synthetic wax			bad
+butyrospermum parkii	Shea		food
+ethylhexyl palmitate			bad
+hyaluronic acid	Hyaluronic acid		additive
+octyldodecanol			bad
+brown sugar	Brown sugar		food
+tomato paste	Tomato paste		food
+sweeteners	Sweeteners	G-SWEETENER	sweetener
+orange	Orange		food
+artificial flavor	Artificial flavouring	G-FLAVOUR	additive
+invert sugar syrup	Invert sugar syrup		food
+mustard	Mustard		food
+paprika extract	Paprika extract (colour)	E160c	additive
+oat fibre	Oat fibre		food
+wholemeal wheat flour	Wholemeal wheat flour		food
+soya flour	Soya flour		food
+strawberry	Strawberry		food
+coriander	Coriander		food
+mango	Mango		food
+tapioca	Tapioca		food
+thiamine hydrochloride	Vitamin B1 (thiamine hydrochloride)		nutrient
+instant coffee	Instant coffee		food
+contains gluten	Contains gluten		note
+wheat bran	Wheat bran		food
+b1	Vitamin B1 (thiamine)		nutrient
+shortening	Shortening (baking fat)		food
+anti-caking agent	Anti-caking agent	G-ANTICAKING	additive
+dipotassium phosphate	Dipotassium phosphate	E340	additive
+chlorphenesin			bad
+ceramide ap			bad
+skim milk	Skimmed milk		food
+from milk	From milk		note
+antioxidants	Antioxidants	G-ANTIOXIDANT	additive
+noodles	Noodles		food
+lemon	Lemon		food
+flavor	Flavouring	G-FLAVOUR	additive
+corn syrup	Corn syrup		food
+glycine	Glycine	E640	additive
+cumin	Cumin		food
+sunflower seeds	Sunflower seeds		food
+enriched high protein wheat flour	Enriched high protein wheat flour		food
+live cultures	Live cultures		food
+hydrogen reduced iron	Reduced iron		nutrient
+bulgaricus	Bulgaricus (yoghurt culture)		food
+thickeners	Thickeners	G-THICKENER	additive
+contains wheat	Contains wheat		note
+granulated cane sugar	Granulated cane sugar		food
+peanut oil	Peanut oil		food
+natural flavourings	Natural flavourings	G-FLAVOUR	additive
+mushroom	Mushroom		food
+stearic acid	Stearic acid	E570	additive
+enzymes	Enzymes	G-ENZYME	additive
+yellow 5 lake	Tartrazine (yellow colour)	E102	additive
+tomato powder	Tomato powder		food
+spice extract	Spice extract		food
+rosemary	Rosemary		food
+white pepper	White pepper		food
+peanut	Peanut		food
+citronellol	Citronellol (flavouring substance)		additive
+salicylic acid			bad
+carbon dioxide	Carbon dioxide	E290	additive
+stem extract			bad
+glyceryl glucoside			bad
+triethanolamine			bad
+diisostearyl malate			bad
+microcrystalline wax	Microcrystalline wax	E905	additive
+sodium phytate			bad
+filtered water	Filtered water		food
+cyanocobalamin	Vitamin B12 (cyanocobalamin)		nutrient
+whey protein concentrate	Whey protein concentrate		food
+flour	Flour		food
+vanilla	Vanilla		food
+sodium carbonate	Sodium carbonate	E500	additive
+curry powder	Curry powder		food
+disodium phosphate	Disodium phosphate	E339	additive
+sodium ascorbate	Sodium ascorbate (vitamin C)	E301	additive
+green tea	Green tea		food
+hydrolysed vegetable protein	Hydrolysed vegetable protein		food
+leavening agent	Raising agent	G-RAISING	additive
+black tea	Black tea		food
+yeast nutrients	Yeast nutrients	G-YEASTFOOD	additive
+food acid	Food acid	G-ACID	additive
+ammonium sulphate	Ammonium sulphate	E517	additive
+hydrogenated vegetable oil	Hydrogenated vegetable oil		food
+chicken meat	Chicken meat		food
+cocoa	Cocoa		food
+baking powder	Baking powder	G-RAISING	additive
+plant-based emulsifiers and enzymes	Plant-based emulsifiers and enzymes		additive
+shallot	Shallot		food
+acetic acid	Acetic acid	E260	additive
+sesame oil	Sesame oil		food
+calcium chloride	Calcium chloride	E509	additive
+disodium diphosphate	Disodium diphosphate	E450	additive
+permitted stabiliser	Permitted stabiliser	G-STABILISER	additive
+thermophilus	Thermophilus (yoghurt culture)		food
+natural colour	Natural colour	G-COLOUR	additive
+raspberry	Raspberry		food
+microcrystalline cellulose	Microcrystalline cellulose	E460	additive
+gellan gum	Gellan gum	E418	additive
+tomato	Tomato		food
+soya sauce	Soy sauce		food
+acid	Acid	G-ACID	additive
+trisodium citrate	Trisodium citrate	E331	additive
+glutamic acid	Glutamic acid	E620	additive
+dl-malic acid	Malic acid	E296	additive
+geraniol	Geraniol (flavouring substance)		additive
+pantothenic acid	Pantothenic acid (vitamin B5)		nutrient
+trehalose	Trehalose (a sugar)		food
+stearyl alcohol			bad
+cholesterol	Cholesterol		note
+fruit oil			bad
+hydroxyethyl acrylate			bad
+jojoba			bad
+parsley	Parsley		food
+molasses	Molasses		food
+gelatin	Gelatine		food
+sunflower lecithin	Sunflower lecithin	E322	additive
+vegetable fats	Vegetable fats		food
+sodium metabisulfite	Sodium metabisulphite	E223	additive
+thiamin	Thiamine (vitamin B1)		nutrient
+may contain	May contain		note
+red pepper powder	Red pepper powder		food
+modified tapioca starch	Modified tapioca starch		additive
+sesame seeds	Sesame seeds		food
+matcha powder	Matcha powder		food
+dough conditioners	Dough conditioners		additive
+leavening agents	Raising agents	G-RAISING	additive
+yoghurt	Yoghurt		food
+disodium 5'-inosinate	Disodium inosinate (flavour enhancer)	E631	additive
+edible gum	Edible gum (thickener)	G-THICKENER	additive
+malt	Malt		food
+magnesium carbonate	Magnesium carbonate	E504	additive
+ferric pyrophosphate	Ferric pyrophosphate (iron)		nutrient
+non dairy creamer	Non-dairy creamer		food
+lysine	Lysine (amino acid)		nutrient
+vitamin d	Vitamin D		nutrient
+beta-carotene	Beta-carotene	E160a	additive
+calcium lactate	Calcium lactate	E327	additive
+soya bean	Soya bean		food
+soy protein	Soya protein		food
+cashews	Cashew nuts		food
+steviol glycosides	Steviol glycosides (stevia sweetener)	E960	sweetener
+disodium 5'-ribonucleotides	Disodium ribonucleotides (flavour enhancer)	E635	additive
+biotin	Biotin (vitamin B7)		nutrient
+ascorbyl palmitate	Ascorbyl palmitate	E304	additive
+maltose	Maltose (malt sugar)		food
+chili powder	Chilli powder		food
+talc	Talc	E553b	additive
+melaleuca alternifolia			bad
+vp copolymer			bad
+ethylhexyl salicylate			bad
+ceramide eop			bad
+olea europaea	Olive		food
+sodium ascorbyl phosphate			bad
+tea tree			bad
+hydroxypropyltrimonium hyaluronate			bad
+serine	Serine (amino acid)		nutrient
+cocamidopropyl betaine			bad
+alanine	Alanine (amino acid)		nutrient
+glutathione	Glutathione		food
+sodium hyaluronate crosspolymer			bad
+benzyl benzoate			bad
+perfume			bad
+synthetic fluorphlogopite			bad
+natural flavors	Natural flavourings	G-FLAVOUR	additive
+pecans	Pecans		food
+glycerol	Glycerol (glycerine)	E422	additive
+caramel color	Caramel colour	E150	additive
+glucose-fructose syrup	Glucose-fructose syrup		food
+pumpkin	Pumpkin		food
+spinach	Spinach		food
+sodium hydrogen carbonate	Bicarbonate of soda	E500	additive
+artificial flavour	Artificial flavouring	G-FLAVOUR	additive
+tocopherols	Tocopherols (vitamin E)	E307	additive
+malted barley	Malted barley		food
+hops	Hops		food
+black pepper powder	Black pepper powder		food
+disodium inosinate	Disodium inosinate (flavour enhancer)	E631	additive
+coconut water	Coconut water		food
+caramel colour	Caramel colour	E150	additive
+wholemeal flour	Wholemeal flour		food
+orange juice concentrate	Orange juice concentrate		food
+disodium 5'-guanylate	Disodium guanylate (flavour enhancer)	E627	additive
+hydrolyzed vegetable protein	Hydrolysed vegetable protein		food
+natural coloring	Natural colouring	G-COLOUR	additive
+sucrose esters of fatty acids	Sucrose esters of fatty acids	E473	additive
+air	Water		food
+garam	Salt		food
+flour treatment agent	Flour treatment agent		additive
+inositol	Inositol		nutrient
+milk calcium	Milk calcium		nutrient
+hydrogenated palm kernel oil	Hydrogenated palm kernel oil		food
+apple juice concentrate	Apple juice concentrate		food
+lactase	Lactase (enzyme)		additive
+nicotinamide	Nicotinamide (vitamin B3)		nutrient
+grape	Grape		food
+lemon juice concentrate	Lemon juice concentrate		food
+flavor enhancer	Flavour enhancer	G-ENHANCER	additive
+cranberries	Cranberries		food
+sodium polyphosphate	Sodium polyphosphate	E452	additive
+baking soda	Bicarbonate of soda	E500	additive
+iodised salt	Iodised salt		food
+palm kernel oil	Palm kernel oil		food
+natural flavoring	Natural flavouring	G-FLAVOUR	additive
+condensed milk	Condensed milk		food
+lactobacillus bulgaricus	Lactobacillus bulgaricus (yoghurt culture)		food
+whole milk	Whole milk		food
+agar	Agar	E406	additive
+streptococcus thermophilus	Streptococcus thermophilus (yoghurt culture)		food
+stevia	Stevia	E960	sweetener
+licorice	Liquorice		food
+lavender	Lavender		food
+caprylyl methicone			bad
+methylpropanediol			bad
+asiatic acid			bad
+carob	Carob		food
+gum			bad
+ethylhexyl triazone			bad
+glyceryl caprylate	Glyceryl caprylate (emulsifier)	E471	additive
+anhydroxylitol			bad
+hydroxyethyl urea			bad
+olive	Olive		food
+red 7 lake			bad
+silica dimethyl silylate			bad
+polyacrylate crosspolymer-6			bad
+trisodium ethylenediamine disuccinate			bad
+mangifera indica	Mango		food
+zinc pca			bad
+simmondsia chinensis			bad
+palmitoyl tripeptide-1			bad
+sodium acetylated hyaluronate			bad
+hydrolyzed sodium hyaluronate			bad
+dibutyl adipate			bad
+ethylhexyl methoxycinnamate			bad
+mica	Mica (pearl colour)	E555	additive
+canola	Canola (rapeseed)		food
+whey	Whey		food
+whole wheat flour	Wholemeal wheat flour		food
+thiamine mononitrate	Vitamin B1 (thiamine mononitrate)		nutrient
+cornstarch	Corn starch		food
+natural flavor	Natural flavouring	G-FLAVOUR	additive
+allura red	Allura red (red colour)	E129	additive
+acesulfame potassium	Acesulfame K	E950	sweetener
+protein blend	Protein blend		food
+whey protein isolate	Whey protein isolate		food
+zinc oxide	Zinc oxide (zinc)		nutrient
+celery	Celery		food
+chocolate	Chocolate		food
+blueberry	Blueberry		food
+dehydrated vegetables	Dried vegetables		food
+chives	Chives		food
+flavoring enhancers	Flavour enhancers	G-ENHANCER	additive
+soy bean	Soya bean		food
+fennel	Fennel		food
+lemongrass	Lemongrass		food
+olive oil	Olive oil		food
+maize starch	Corn starch		food
+durum wheat semolina	Durum wheat semolina		food
+sodium acid pyrophosphate	Sodium acid pyrophosphate	E450	additive
+natural vanilla flavour	Natural vanilla flavouring	G-FLAVOUR	additive
+extra virgin olive oil	Extra virgin olive oil		food
+red chilli	Red chilli		food
+nutmeg	Nutmeg		food
+synthetic flavour	Artificial flavouring	G-FLAVOUR	additive
+fat-reduced cocoa powder	Fat-reduced cocoa powder		food
+of plant origin	Of plant origin		note
+cashew nuts	Cashew nuts		food
+low fat milk	Low fat milk		food
+beta-glucan	Beta-glucan (fibre)		food
+sodium tripolyphosphate	Sodium tripolyphosphate	E451	additive
+live yoghurt cultures	Live yoghurt cultures		food
+hydrolysed plant protein	Hydrolysed vegetable protein		food
+seasoning powder	Seasoning powder		food
+zinc sulfate	Zinc sulphate (zinc)		nutrient
+ramuan	Ingredients		note
+oat base	Oat base		food
+aspartame	Aspartame	E951	sweetener
+color	Colour	G-COLOUR	additive
+rice powder	Rice powder		food
+glazing agent	Glazing agent	G-GLAZE	additive
+gum arabic	Gum arabic	E414	additive
+colours	Colours	G-COLOUR	additive
+crustacean	Crustacean		food
+seaweed	Seaweed		food
+clove	Clove		food
+thyme	Thyme		food
+blackcurrant	Blackcurrant		food
+maltose syrup	Maltose syrup		food
+linseed	Linseed (flaxseed)		food
+coffee extract	Coffee extract		food
+cheese powder	Cheese powder		food
+contains egg	Contains egg		note
+bisabolol			bad
+sodium lactate	Sodium lactate	E325	additive
+penstabil	Stabiliser	G-STABILISER	additive
+gluconolactone	Glucono delta-lactone	E575	additive
+rosmarinus officinalis	Rosemary		food
+madecassic acid			bad
+asiaticoside			bad
+isododecane			bad
+leaf oil			bad
+ammonium acryloyldimethyltaurate			bad
+amodimethicone			bad
+chondrus crispus extract	Irish moss (seaweed) extract		food
+ceratonia siliqua	Carob		food
+cyclopentasiloxane			bad
+xylitylglucoside			bad
+cocos nucifera	Coconut		food
+polybutene			bad
+phytosteryl			bad
+seed extract			bad
+centella asiatica leaf extract			bad
+palmitoyl tetrapeptide-7			bad
+vinyl dimethicone			bad
+ectoin			bad
+helianthus annuus	Sunflower		food
+sodium dna			bad
+threonine	Threonine (amino acid)		nutrient
+glycolic acid			bad

@@ -1,0 +1,1523 @@
+{
+ "E100": {
+  "name": "Curcumin",
+  "job": "yellow colour",
+  "what": "The yellow pigment in turmeric root. It gives curry products, snacks and drinks a bright yellow colour."
+ },
+ "E102": {
+  "name": "Tartrazine",
+  "job": "yellow colour",
+  "what": "A synthetic lemon-yellow dye. It gives sweets, drinks and snacks a bright, even colour.",
+  "note": "UK government guidance says foods with this colour must carry the warning \"May have an adverse effect on activity and attention in children\".",
+  "source": "https://www.gov.uk/food-labelling-and-packaging/food-and-drink-warnings"
+ },
+ "E110": {
+  "name": "Sunset yellow",
+  "job": "orange-yellow colour",
+  "what": "A synthetic orange dye. It colours drinks, sweets, sauces and snacks.",
+  "note": "UK government guidance says foods with this colour must carry the warning \"May have an adverse effect on activity and attention in children\".",
+  "source": "https://www.gov.uk/food-labelling-and-packaging/food-and-drink-warnings"
+ },
+ "E1100": {
+  "name": "Amylase",
+  "job": "enzyme",
+  "what": "A protein that breaks starch into sugars, usually made using fungi or bacteria. It helps bread rise, brown and stay soft."
+ },
+ "E1101": {
+  "name": "Papain",
+  "job": "enzyme",
+  "what": "A protein-cutting enzyme taken from papaya. It is used to make meat more tender."
+ },
+ "E1102": {
+  "name": "Glucose oxidase",
+  "job": "enzyme",
+  "what": "An enzyme usually made using moulds. It strengthens bread dough, and it can use up oxygen so foods keep their colour and flavour."
+ },
+ "E1104": {
+  "name": "Lipase",
+  "job": "enzyme",
+  "what": "An enzyme that breaks down fats, made using microbes or taken from animals. It improves bread dough and builds flavour in cheese."
+ },
+ "E1105": {
+  "name": "Lysozyme",
+  "job": "preservative",
+  "what": "An enzyme usually taken from egg white. It stops certain bacteria from growing, mostly in ripened cheese.",
+  "note": "SFA Singapore lists eggs and egg products among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E120": {
+  "name": "Cochineal (carmine)",
+  "job": "red colour",
+  "what": "A red dye made from dried scale insects. It gives sweets, yogurt, drinks and processed meat a pink or red colour.",
+  "note": "The US FDA requires this colour to be named on food labels because some people may have an allergic reaction to it.",
+  "source": "https://www.fda.gov/food/color-additives-information-consumers/color-additives-questions-and-answers-consumers"
+ },
+ "E1200": {
+  "name": "Polydextrose",
+  "job": "bulking agent, fibre",
+  "what": "A type of fibre made from glucose and a little sorbitol. It adds body to foods with less sugar or fat."
+ },
+ "E1203": {
+  "name": "Polyvinyl alcohol",
+  "job": "coating",
+  "what": "A synthetic material that dissolves in water. It forms a thin film that protects tablets and supplements from moisture."
+ },
+ "E1204": {
+  "name": "Pullulan",
+  "job": "coating, film former",
+  "what": "A tasteless carbohydrate made by fermenting starch with a fungus. It forms clear films for capsules, coatings and breath strips."
+ },
+ "E123": {
+  "name": "Amaranth",
+  "job": "red colour",
+  "what": "A synthetic dark red dye, not related to the grain with the same name. It gives foods and drinks a red or purple-red colour.",
+  "note": "The US FDA lists this dye as a non-permitted colour in its import alert on foods with illegal colours.",
+  "source": "https://www.accessdata.fda.gov/cms_ia/importalert_118.html"
+ },
+ "E124": {
+  "name": "Ponceau 4R",
+  "job": "red colour",
+  "what": "A synthetic strawberry-red dye. It colours sweets, drinks, desserts and some processed meats.",
+  "note": "UK government guidance says foods with this colour must carry the warning \"May have an adverse effect on activity and attention in children\".",
+  "source": "https://www.gov.uk/food-labelling-and-packaging/food-and-drink-warnings"
+ },
+ "E127": {
+  "name": "Erythrosine",
+  "job": "red colour",
+  "what": "A synthetic cherry-pink dye that contains iodine. It colours cherries, sweets and cake decorations.",
+  "note": "In January 2025 the US FDA revoked its approval over cancer in rats, giving food makers until 15 January 2027. It says the rat mechanism does not occur in humans.",
+  "source": "https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no-3-food-and-ingested-drugs"
+ },
+ "E129": {
+  "name": "Allura red",
+  "job": "red colour",
+  "what": "A synthetic red dye. It gives drinks, sweets, cereals and snacks a bright red or orange colour.",
+  "note": "UK government guidance says foods with this colour must carry the warning \"May have an adverse effect on activity and attention in children\".",
+  "source": "https://www.gov.uk/food-labelling-and-packaging/food-and-drink-warnings"
+ },
+ "E132": {
+  "name": "Indigo carmine",
+  "job": "blue colour",
+  "what": "A synthetic dark blue dye. It colours sweets, ice cream and baked goods.",
+  "note": "The US FDA is working with food companies to remove this dye by the end of 2027, through voluntary commitments (as of October 2026).",
+  "source": "https://www.fda.gov/food/color-additives-information-consumers/tracking-food-industry-pledges-remove-petroleum-based-food-dyes"
+ },
+ "E133": {
+  "name": "Brilliant blue",
+  "job": "blue colour",
+  "what": "A synthetic bright blue dye. It colours sweets and drinks, and is mixed with yellow dyes to make green.",
+  "note": "The US FDA is working with food companies to remove this dye by the end of 2027, through voluntary commitments (as of October 2026).",
+  "source": "https://www.fda.gov/food/color-additives-information-consumers/tracking-food-industry-pledges-remove-petroleum-based-food-dyes"
+ },
+ "E134": {
+  "name": "Spirulina blue",
+  "job": "blue colour",
+  "what": "A blue pigment taken from blue-green algae. It gives sweets, ice cream and drinks a blue or green colour."
+ },
+ "E1404": {
+  "name": "Oxidised starch",
+  "job": "thickener",
+  "what": "Starch from plants such as corn or tapioca, treated so it stays thin and clear when cooked. It is used in coatings, batters and sweets."
+ },
+ "E141": {
+  "name": "Sodium copper chlorophyllin",
+  "job": "green colour",
+  "what": "A green colour made from the pigment in plants, with copper added to keep it bright. It colours sweets, noodles and drinks."
+ },
+ "E1412": {
+  "name": "Distarch phosphate",
+  "job": "thickener",
+  "what": "Plant starch treated to cope better with heat, acid and stirring. It keeps sauces, soups and fillings thick."
+ },
+ "E1413": {
+  "name": "Phosphated distarch phosphate",
+  "job": "thickener",
+  "what": "Plant starch treated to stay thick through heating, chilling and freezing. It is used in sauces, noodles and frozen meals."
+ },
+ "E1414": {
+  "name": "Acetylated distarch phosphate",
+  "job": "thickener",
+  "what": "Plant starch treated to stay smooth through cooking, chilling and freezing. It thickens sauces and gives noodles a springy bite."
+ },
+ "E1420": {
+  "name": "Starch acetate",
+  "job": "thickener",
+  "what": "Plant starch treated with a form of vinegar acid. It stays soft and clear, so noodles, sauces and baked goods keep their texture."
+ },
+ "E1422": {
+  "name": "Acetylated distarch adipate",
+  "job": "thickener",
+  "what": "Plant starch treated to stay thick in heat and acid. It keeps sauces, yogurt and fruit fillings smooth."
+ },
+ "E143": {
+  "name": "Fast green FCF",
+  "job": "green colour",
+  "what": "A synthetic blue-green dye. It colours sweets, drinks, jellies and desserts.",
+  "note": "The US FDA is working with food companies to remove this dye by the end of 2027, through voluntary commitments (as of October 2026).",
+  "source": "https://www.fda.gov/food/color-additives-information-consumers/tracking-food-industry-pledges-remove-petroleum-based-food-dyes"
+ },
+ "E1440": {
+  "name": "Hydroxypropyl starch",
+  "job": "thickener",
+  "what": "Plant starch treated to hold water better. It keeps noodles, sauces and frozen foods soft and stops them from weeping liquid."
+ },
+ "E1442": {
+  "name": "Hydroxypropyl distarch phosphate",
+  "job": "thickener",
+  "what": "Plant starch treated to stay smooth through heating, freezing and thawing. It thickens sauces, desserts and ready meals."
+ },
+ "E1450": {
+  "name": "Starch sodium octenyl succinate",
+  "job": "emulsifier, thickener",
+  "what": "Plant starch treated so it can hold oil and water together. It is used in dressings, creamers and powdered flavours."
+ },
+ "E150": {
+  "name": "Caramel colour",
+  "job": "brown colour",
+  "what": "A brown colour made by heating sugars. It darkens cola, soy sauce, gravy and baked goods."
+ },
+ "E1505": {
+  "name": "Triethyl citrate",
+  "job": "stabiliser, flavour carrier",
+  "what": "A liquid made from citric acid and alcohol. It helps dried egg white whip up well and carries flavours."
+ },
+ "E150a": {
+  "name": "Plain caramel colour",
+  "job": "brown colour",
+  "what": "A brown colour made by heating sugar, without ammonia or sulphites. It colours sauces, drinks and baked goods."
+ },
+ "E150b": {
+  "name": "Caustic sulphite caramel colour",
+  "job": "brown colour",
+  "what": "A brown colour made by heating sugar with sulphite compounds. It is used mainly in spirits and other drinks."
+ },
+ "E150c": {
+  "name": "Ammonia caramel colour",
+  "job": "brown colour",
+  "what": "A brown colour made by heating sugar with ammonia compounds. It colours beer, soy sauce, gravy and sauces.",
+  "note": "The US FDA says small amounts of 4-MEI form when this type is made. It sees no immediate or short-term health risk at levels expected in food.",
+  "source": "https://www.fda.gov/food/food-additives-petitions/questions-answers-about-4-mei"
+ },
+ "E150d": {
+  "name": "Sulphite ammonia caramel colour",
+  "job": "brown colour",
+  "what": "A dark brown colour made by heating sugar with sulphite and ammonia compounds. It stays stable in acidic drinks such as cola.",
+  "note": "The US FDA says small amounts of 4-MEI form when this type is made. It sees no immediate or short-term health risk at levels expected in food.",
+  "source": "https://www.fda.gov/food/food-additives-petitions/questions-answers-about-4-mei"
+ },
+ "E1510": {
+  "name": "Ethanol (alcohol)",
+  "job": "solvent, preservative",
+  "what": "The same substance that gives beer and wine their strength, usually made by fermenting sugars. It carries flavours or helps food keep longer."
+ },
+ "E1519": {
+  "name": "Benzyl alcohol",
+  "job": "flavour carrier",
+  "what": "A liquid with a faint sweet smell, found in some fruits and usually made synthetically. It dissolves flavourings so they mix evenly."
+ },
+ "E1520": {
+  "name": "Propylene glycol",
+  "job": "moisture keeper, solvent",
+  "what": "A clear, slightly sweet synthetic liquid. It carries flavours and colours, and keeps foods such as noodles and cakes moist."
+ },
+ "E1521": {
+  "name": "Polyethylene glycol",
+  "job": "coating, carrier",
+  "what": "A synthetic waxy or liquid material that dissolves in water. It is used in tablet coatings and to carry sweeteners or flavours."
+ },
+ "E153": {
+  "name": "Vegetable carbon",
+  "job": "black colour",
+  "what": "A fine black powder made by charring plant material such as wood, bamboo or coconut shells. It colours sweets, buns and cheese coatings."
+ },
+ "E160a": {
+  "name": "Beta-carotene",
+  "job": "orange-yellow colour",
+  "what": "The orange pigment in carrots, taken from plants, algae or fungi, or made synthetically. The body can turn it into vitamin A."
+ },
+ "E160b": {
+  "name": "Annatto",
+  "job": "orange colour",
+  "what": "A yellow to orange colour from the seeds of the achiote tree. It colours cheese, margarine and snacks."
+ },
+ "E160c": {
+  "name": "Paprika extract",
+  "job": "orange-red colour",
+  "what": "A colour taken from sweet red peppers. It gives sauces, snacks and processed meat an orange-red colour."
+ },
+ "E160d": {
+  "name": "Lycopene",
+  "job": "red colour",
+  "what": "The red pigment in tomatoes. It is taken from tomatoes, made using a fungus or made synthetically, and colours foods red."
+ },
+ "E161b": {
+  "name": "Lutein",
+  "job": "yellow colour",
+  "what": "A yellow pigment found in leafy greens and egg yolk, usually taken from marigold flowers. It colours foods and is added to supplements."
+ },
+ "E162": {
+  "name": "Beetroot red",
+  "job": "red colour",
+  "what": "A purple-red colour taken from beets. It gives ice cream, yogurt, sweets and meat-free products a pink or red colour."
+ },
+ "E163": {
+  "name": "Anthocyanins",
+  "job": "red-purple colour",
+  "what": "Red, purple and blue pigments from grapes, berries, purple sweet potato and other plants. They colour drinks, sweets and desserts."
+ },
+ "E164": {
+  "name": "Gardenia yellow",
+  "job": "yellow colour",
+  "what": "A colour taken from the fruit of a flowering shrub. It colours noodles, sweets and desserts, mostly in East Asian foods."
+ },
+ "E165": {
+  "name": "Gardenia blue",
+  "job": "blue colour",
+  "what": "A colour made by treating an extract of a flowering shrub's fruit with enzymes and protein. It colours sweets, drinks and desserts."
+ },
+ "E170": {
+  "name": "Calcium carbonate",
+  "job": "calcium source, anti-caking",
+  "what": "The mineral found in chalk and limestone. It adds calcium, whitens food or keeps powders flowing freely."
+ },
+ "E171": {
+  "name": "Titanium dioxide",
+  "job": "white colour",
+  "what": "A white mineral powder. It makes sweets, chewing gum, icing and coatings look white and opaque.",
+  "note": "The EU withdrew approval for its use in food in 2022, after EFSA said it could not rule out concerns about damage to DNA.",
+  "source": "https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/re-evaluation_en"
+ },
+ "E172": {
+  "name": "Iron oxides",
+  "job": "red, yellow, black colour",
+  "what": "Mineral pigments related to rust, made for food use. They colour coatings, sweets, sausage skins and tablets."
+ },
+ "E200": {
+  "name": "Sorbic acid",
+  "job": "preservative",
+  "what": "A mild acid first found in rowan berries, now made synthetically. It slows mould and yeast in cheese, bread and drinks."
+ },
+ "E202": {
+  "name": "Potassium sorbate",
+  "job": "preservative",
+  "what": "A salt made from sorbic acid that dissolves easily in water. It slows mould and yeast in drinks, sauces, cakes and dried fruit."
+ },
+ "E210": {
+  "name": "Benzoic acid",
+  "job": "preservative",
+  "what": "An acid found in some berries and usually made synthetically for food. It slows yeast, mould and bacteria in acidic foods."
+ },
+ "E211": {
+  "name": "Sodium benzoate",
+  "job": "preservative",
+  "what": "A synthetic salt that dissolves easily in water. It slows yeast, mould and bacteria in soft drinks, sauces and pickles.",
+  "note": "The US FDA says benzoates can form very low levels of benzene in some drinks that also contain vitamin C, but levels found were not a concern.",
+  "source": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages"
+ },
+ "E214": {
+  "name": "Ethylparaben",
+  "job": "preservative",
+  "what": "A synthetic preservative from the paraben family. It slows mould and yeast in foods such as sauces and snack coatings."
+ },
+ "E215": {
+  "name": "Sodium ethylparaben",
+  "job": "preservative",
+  "what": "A synthetic preservative from the paraben family, in a form that dissolves easily in water. It slows mould and yeast."
+ },
+ "E216": {
+  "name": "Propylparaben",
+  "job": "preservative",
+  "what": "A synthetic preservative from the paraben family. It slows mould and yeast in baked goods, sauces and other foods."
+ },
+ "E218": {
+  "name": "Methylparaben",
+  "job": "preservative",
+  "what": "A synthetic preservative from the paraben family. It slows mould and yeast in sauces, drinks and snack coatings."
+ },
+ "E219": {
+  "name": "Sodium methylparaben",
+  "job": "preservative",
+  "what": "A synthetic preservative from the paraben family, in a form that dissolves easily in water. It slows mould and yeast."
+ },
+ "E220": {
+  "name": "Sulphur dioxide",
+  "job": "preservative",
+  "what": "A gas made by burning sulphur. It keeps dried fruit bright and stops wine and juices from spoiling or browning.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E221": {
+  "name": "Sodium sulphite",
+  "job": "preservative",
+  "what": "A synthetic salt that releases sulphur dioxide. It slows browning and spoilage in dried fruit, vegetables and drinks.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E222": {
+  "name": "Sodium bisulphite",
+  "job": "preservative",
+  "what": "A synthetic salt that releases sulphur dioxide. It slows browning and spoilage in fruit, vegetables and drinks.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E223": {
+  "name": "Sodium metabisulphite",
+  "job": "preservative, dough softener",
+  "what": "A synthetic salt that releases sulphur dioxide. It keeps dried fruit and seafood from darkening and softens biscuit dough.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E224": {
+  "name": "Potassium metabisulphite",
+  "job": "preservative",
+  "what": "A synthetic salt that releases sulphur dioxide. It is used mostly in wine and fruit products to stop spoilage and browning.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among ingredients known to cause hypersensitivity, which must be declared on food labels.",
+  "source": "https://www.sfa.gov.sg/docs/default-source/food-manufacturing-and-storage/a-guide-to-food-labelling-and-advertisements.pdf"
+ },
+ "E233": {
+  "name": "Thiabendazole",
+  "job": "anti-mould agent",
+  "what": "A synthetic fungicide. It is applied to the skin of citrus fruit and bananas after harvest to stop mould during shipping."
+ },
+ "E234": {
+  "name": "Nisin",
+  "job": "preservative",
+  "what": "A small protein made by bacteria used in dairy fermentation. It stops certain other bacteria from growing in cheese and canned foods."
+ },
+ "E235": {
+  "name": "Natamycin",
+  "job": "preservative",
+  "what": "An antifungal substance made by soil bacteria. It is used on the surface of cheese and dried sausages to stop mould."
+ },
+ "E249": {
+  "name": "Potassium nitrite",
+  "job": "preservative, colour fixer",
+  "what": "A salt used to cure meat. It slows bacteria and gives ham and bacon their pink colour and cured taste.",
+  "note": "EFSA said in 2017 that nitrite is linked to nitrosamines, some of which cause cancer, but rated the contribution from approved additive levels as of low concern.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615"
+ },
+ "E250": {
+  "name": "Sodium nitrite",
+  "job": "preservative, colour fixer",
+  "what": "A salt used to cure meat. It slows the bacteria that cause botulism and gives ham, bacon and sausages their pink colour.",
+  "note": "EFSA said in 2017 that nitrite is linked to nitrosamines, some of which cause cancer, but rated the contribution from approved additive levels as of low concern.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615"
+ },
+ "E251": {
+  "name": "Sodium nitrate",
+  "job": "preservative",
+  "what": "A mineral salt used in slow-cured meats and some cheeses. It slowly turns into nitrite, which holds back bacteria.",
+  "note": "EFSA said in 2017 that nitrate from additives stayed within its intake limit, but intake from all sources combined may exceed it for some people.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615"
+ },
+ "E252": {
+  "name": "Potassium nitrate",
+  "job": "preservative",
+  "what": "A mineral salt also known as saltpetre, used in slow-cured meats and some cheeses. It slowly turns into nitrite, which holds back bacteria.",
+  "note": "EFSA said in 2017 that nitrate from additives stayed within its intake limit, but intake from all sources combined may exceed it for some people.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615"
+ },
+ "E260": {
+  "name": "Acetic acid",
+  "job": "acidity regulator, preservative",
+  "what": "The acid that makes vinegar sour. It adds sharpness and slows bacteria in pickles, sauces and dressings."
+ },
+ "E262": {
+  "name": "Sodium acetate",
+  "job": "acidity regulator, preservative",
+  "what": "A salt made from the acid in vinegar. It slows spoilage in bread and meat, and gives some crisps a vinegar taste."
+ },
+ "E263": {
+  "name": "Calcium acetate",
+  "job": "acidity regulator, stabiliser",
+  "what": "A salt made from calcium and the acid in vinegar. It controls acidity and helps some foods thicken or set."
+ },
+ "E265": {
+  "name": "Dehydroacetic acid",
+  "job": "preservative",
+  "what": "A synthetic acid. It slows mould and yeast in foods such as cheese, butter and margarine."
+ },
+ "E266": {
+  "name": "Sodium dehydroacetate",
+  "job": "preservative",
+  "what": "A synthetic salt that dissolves easily in water. It slows mould and yeast in foods such as pickles, butter and cheese."
+ },
+ "E270": {
+  "name": "Lactic acid",
+  "job": "acidity regulator",
+  "what": "The mild acid found in yogurt and kimchi, usually made by fermenting sugars from corn or beet. It adds sourness and slows bacteria."
+ },
+ "E280": {
+  "name": "Propionic acid",
+  "job": "preservative",
+  "what": "An acid that also forms naturally in Swiss-type cheese. It slows mould in bread and other baked goods."
+ },
+ "E281": {
+  "name": "Sodium propionate",
+  "job": "preservative",
+  "what": "A salt of an acid that also forms in Swiss-type cheese. It slows mould in bread, cakes and wraps."
+ },
+ "E282": {
+  "name": "Calcium propionate",
+  "job": "preservative",
+  "what": "A salt of an acid that also forms in Swiss-type cheese. It keeps packaged bread from going mouldy."
+ },
+ "E290": {
+  "name": "Carbon dioxide",
+  "job": "fizz, packaging gas",
+  "what": "The gas that makes bubbles in soft drinks and beer. It is also used in packs to slow spoilage."
+ },
+ "E296": {
+  "name": "Malic acid",
+  "job": "acidity regulator",
+  "what": "The acid that gives green apples their sharp taste, usually made synthetically. It adds a lasting sourness to sweets and drinks."
+ },
+ "E297": {
+  "name": "Fumaric acid",
+  "job": "acidity regulator",
+  "what": "A strong-tasting sour acid found in some plants and usually made synthetically. It is used in powdered drinks, sweets and tortillas."
+ },
+ "E300": {
+  "name": "Vitamin C (ascorbic acid)",
+  "job": "antioxidant",
+  "what": "A vitamin found in fruit and vegetables, usually made from glucose. It slows browning, strengthens bread dough or adds nutrition."
+ },
+ "E301": {
+  "name": "Sodium ascorbate",
+  "job": "antioxidant",
+  "what": "A less sour salt form of vitamin C. It helps cured meats keep their pink colour and slows changes in flavour."
+ },
+ "E302": {
+  "name": "Calcium ascorbate",
+  "job": "antioxidant",
+  "what": "A less sour salt form of vitamin C that also contains calcium. It slows browning, for example in cut fruit."
+ },
+ "E304": {
+  "name": "Ascorbyl palmitate",
+  "job": "antioxidant",
+  "what": "Vitamin C joined to a fatty acid so it mixes with oil. It slows oils and fatty foods from going rancid."
+ },
+ "E306": {
+  "name": "Mixed tocopherols (vitamin E)",
+  "job": "antioxidant",
+  "what": "An extract from vegetable oils such as soya or sunflower. It slows oils and fatty foods from going rancid."
+ },
+ "E307": {
+  "name": "Tocopherol (vitamin E)",
+  "job": "antioxidant",
+  "what": "A fat-loving vitamin made synthetically or taken from vegetable oils. It slows oils and fatty foods from going rancid."
+ },
+ "E307b": {
+  "name": "Mixed tocopherols (vitamin E)",
+  "job": "antioxidant",
+  "what": "A concentrate of several forms of the vitamin, taken from vegetable oils such as soya. It slows fats from going rancid."
+ },
+ "E310": {
+  "name": "Propyl gallate",
+  "job": "antioxidant",
+  "what": "A synthetic compound made from gallic acid, which is found in plants. It slows oils and fatty foods from going rancid."
+ },
+ "E315": {
+  "name": "Erythorbic acid",
+  "job": "antioxidant",
+  "what": "A close relative of vitamin C made from sugar, with little vitamin effect. It keeps the colour and flavour of meat and drinks."
+ },
+ "E316": {
+  "name": "Sodium erythorbate",
+  "job": "antioxidant",
+  "what": "A salt of a close relative of vitamin C, made from sugar. It helps ham, bacon and sausages keep their pink colour."
+ },
+ "E319": {
+  "name": "TBHQ",
+  "job": "antioxidant",
+  "what": "A synthetic compound that mixes with fat. It slows frying oils, instant noodles and snacks from going rancid."
+ },
+ "E320": {
+  "name": "BHA",
+  "job": "antioxidant",
+  "what": "A synthetic waxy compound that mixes with fat. It slows oils, snacks and cereals from going rancid.",
+  "note": "The US FDA began a new review in February 2026, noting a US programme lists it as \"reasonably anticipated to be a human carcinogen\" based on animal studies.",
+  "source": "https://www.fda.gov/news-events/press-announcements/fda-launches-assessment-bha-common-food-chemical-preservative"
+ },
+ "E321": {
+  "name": "BHT",
+  "job": "antioxidant",
+  "what": "A synthetic compound that mixes with fat. It slows oils, cereals, snacks and chewing gum from going stale or rancid.",
+  "note": "The US FDA includes it on its list of food chemicals under review, at the scientific assessment stage as of December 2026.",
+  "source": "https://www.fda.gov/food/food-chemical-safety/list-select-chemicals-food-supply-under-fda-review"
+ },
+ "E322": {
+  "name": "Lecithin",
+  "job": "emulsifier",
+  "what": "A fatty substance from soya beans, sunflower seeds or egg yolk. It helps oil and water mix and keeps chocolate smooth."
+ },
+ "E325": {
+  "name": "Sodium lactate",
+  "job": "preservative, moisture keeper",
+  "what": "A salt of lactic acid, usually made by fermenting sugar. It keeps meat products moist and slows bacteria."
+ },
+ "E326": {
+  "name": "Potassium lactate",
+  "job": "preservative, moisture keeper",
+  "what": "A salt of lactic acid, usually made by fermenting sugar. It slows bacteria in cooked meats, often in place of sodium salts."
+ },
+ "E327": {
+  "name": "Calcium lactate",
+  "job": "firming agent, calcium source",
+  "what": "A salt of lactic acid, usually made by fermenting sugar. It keeps fruit and vegetables firm and adds calcium."
+ },
+ "E330": {
+  "name": "Citric acid",
+  "job": "acidity regulator",
+  "what": "The acid that makes lemons sour, usually made by fermenting sugar with a mould. It adds tang and helps keep colour and flavour."
+ },
+ "E331": {
+  "name": "Sodium citrate",
+  "job": "acidity regulator, emulsifier",
+  "what": "A salt of the acid found in lemons. It softens sourness in drinks and helps processed cheese melt smoothly."
+ },
+ "E332": {
+  "name": "Potassium citrate",
+  "job": "acidity regulator",
+  "what": "A salt of the acid found in lemons. It softens sourness in drinks and jams, and adds potassium."
+ },
+ "E333": {
+  "name": "Calcium citrate",
+  "job": "acidity regulator, calcium source",
+  "what": "A salt of the acid found in lemons. It controls acidity, keeps vegetables firm and adds calcium."
+ },
+ "E334": {
+  "name": "Tartaric acid",
+  "job": "acidity regulator",
+  "what": "The main acid in grapes, often collected from winemaking. It gives sweets, drinks and jams a sharp taste."
+ },
+ "E336": {
+  "name": "Cream of tartar",
+  "job": "raising agent, stabiliser",
+  "what": "A powder that forms when grape juice turns into wine. It helps baking powder work and keeps whipped egg white firm."
+ },
+ "E338": {
+  "name": "Phosphoric acid",
+  "job": "acidity regulator",
+  "what": "An acid made from phosphate minerals. It gives cola its sharp taste."
+ },
+ "E339": {
+  "name": "Sodium phosphate",
+  "job": "acidity regulator, emulsifier",
+  "what": "Salts made from phosphate minerals. They keep processed cheese smooth, meat juicy and powdered drinks stable."
+ },
+ "E340": {
+  "name": "Potassium phosphate",
+  "job": "acidity regulator, stabiliser",
+  "what": "Salts made from phosphate minerals. They stop creamers and milk drinks from curdling and control acidity."
+ },
+ "E341": {
+  "name": "Calcium phosphate",
+  "job": "raising agent, anti-caking",
+  "what": "Mineral salts usually made from phosphate rock. They help cakes rise, keep powders flowing freely and add calcium."
+ },
+ "E350": {
+  "name": "Sodium malate",
+  "job": "acidity regulator",
+  "what": "A salt of the acid found in apples. It controls sourness and adds a mild salty taste to snacks and drinks."
+ },
+ "E355": {
+  "name": "Adipic acid",
+  "job": "acidity regulator",
+  "what": "A synthetic acid with a mild, lasting sour taste. It is used in jelly powders, drink mixes and fillings."
+ },
+ "E363": {
+  "name": "Succinic acid",
+  "job": "acidity regulator, flavouring",
+  "what": "An acid found in shellfish and fermented foods, made synthetically or by fermentation. It adds a sour, savoury taste."
+ },
+ "E364": {
+  "name": "Disodium succinate",
+  "job": "flavour enhancer",
+  "what": "A salt with a savoury, shellfish-like taste, usually made synthetically. It boosts flavour in soups, seasonings and snacks."
+ },
+ "E381": {
+  "name": "Ferric ammonium citrate",
+  "job": "iron source, anti-caking",
+  "what": "An iron salt made with citric acid. It adds iron to foods and drinks, or stops salt from clumping."
+ },
+ "E385": {
+  "name": "Calcium disodium EDTA",
+  "job": "colour and flavour keeper",
+  "what": "A synthetic compound that binds traces of metal. This keeps mayonnaise, dressings and canned foods from changing colour or going rancid."
+ },
+ "E386": {
+  "name": "Disodium EDTA",
+  "job": "colour and flavour keeper",
+  "what": "A synthetic compound that binds traces of metal. This slows changes in colour and flavour in sauces, dressings and canned foods."
+ },
+ "E389": {
+  "name": "Dilauryl thiodipropionate",
+  "job": "antioxidant",
+  "what": "A synthetic compound that mixes with fat. It slows oils and fatty foods from going rancid."
+ },
+ "E391": {
+  "name": "Phytic acid",
+  "job": "colour and flavour keeper",
+  "what": "A compound found in grains, seeds and bran, often taken from rice bran or corn. It binds metals that cause changes in colour."
+ },
+ "E392": {
+  "name": "Rosemary extract",
+  "job": "antioxidant",
+  "what": "Compounds taken from the leaves of the herb. They slow oils, meat products and snacks from going rancid."
+ },
+ "E401": {
+  "name": "Sodium alginate",
+  "job": "thickener, gelling agent",
+  "what": "A gum taken from brown seaweed. It thickens foods and forms gels, such as in bubble tea pearls and restructured foods."
+ },
+ "E402": {
+  "name": "Potassium alginate",
+  "job": "thickener, gelling agent",
+  "what": "A gum taken from brown seaweed. It thickens foods and helps them set, without adding sodium."
+ },
+ "E405": {
+  "name": "Propylene glycol alginate",
+  "job": "stabiliser, thickener",
+  "what": "A gum from brown seaweed, treated to work in acidic foods. It keeps dressings mixed, noodles springy and beer foam steady."
+ },
+ "E406": {
+  "name": "Agar",
+  "job": "gelling agent",
+  "what": "A jelly-forming substance taken from red seaweed. It sets jellies, desserts and sweets, and stays firm at room temperature."
+ },
+ "E407": {
+  "name": "Carrageenan",
+  "job": "thickener, gelling agent",
+  "what": "A gum taken from red seaweed. It keeps milk drinks smooth, sets desserts and helps cooked meats hold water."
+ },
+ "E410": {
+  "name": "Locust bean gum",
+  "job": "thickener",
+  "what": "A powder made from carob tree seeds. It makes ice cream, cream cheese and sauces thick and smooth."
+ },
+ "E412": {
+  "name": "Guar gum",
+  "job": "thickener",
+  "what": "A powder made from the seeds of a bean plant. It thickens sauces, ice cream and drinks, and improves gluten-free bread."
+ },
+ "E413": {
+  "name": "Tragacanth gum",
+  "job": "thickener",
+  "what": "The dried sap of a Middle Eastern shrub. It thickens sauces and makes icing easy to shape."
+ },
+ "E414": {
+  "name": "Gum arabic",
+  "job": "stabiliser, coating",
+  "what": "The dried sap of acacia trees. It keeps flavour oils mixed into drinks and gives sweets a glossy coating."
+ },
+ "E415": {
+  "name": "Xanthan gum",
+  "job": "thickener",
+  "what": "A gum made by fermenting sugar with bacteria. It keeps sauces and dressings thick and stops them from separating."
+ },
+ "E416": {
+  "name": "Karaya gum",
+  "job": "thickener",
+  "what": "The dried sap of an Indian tree. It thickens sauces, toppings and fillings, and helps them hold together."
+ },
+ "E417": {
+  "name": "Tara gum",
+  "job": "thickener",
+  "what": "A powder made from the seeds of a South American tree. It keeps ice cream and desserts smooth."
+ },
+ "E418": {
+  "name": "Gellan gum",
+  "job": "gelling agent, stabiliser",
+  "what": "A gum made by fermenting sugar with bacteria. It sets jellies and keeps bits evenly spread in plant milks and drinks."
+ },
+ "E420": {
+  "name": "Sorbitol",
+  "job": "sweetener, moisture keeper",
+  "what": "A sugar alcohol found in some fruits and usually made from glucose. It sweetens sugar-free sweets and keeps cakes and seafood products moist.",
+  "note": "The US FDA says foods containing it must carry a label warning that \"excess consumption may have a laxative effect\".",
+  "source": "https://www.accessdata.fda.gov/scripts/InteractiveNutritionFactsLabel/assets/InteractiveNFL_SugarAlcohols_October2021.pdf"
+ },
+ "E421": {
+  "name": "Mannitol",
+  "job": "sweetener, anti-caking",
+  "what": "A sugar alcohol found in seaweed and mushrooms, usually made from sugars. It sweetens sugar-free gum and is dusted on sweets to stop sticking.",
+  "note": "The US FDA says foods containing it must carry a label warning that \"excess consumption may have a laxative effect\".",
+  "source": "https://www.accessdata.fda.gov/scripts/InteractiveNutritionFactsLabel/assets/InteractiveNFL_SugarAlcohols_October2021.pdf"
+ },
+ "E422": {
+  "name": "Glycerol (glycerine)",
+  "job": "moisture keeper",
+  "what": "A sweet, syrupy liquid made from plant oils, animal fats or synthetically. It keeps cakes, icing and wraps soft."
+ },
+ "E424": {
+  "name": "Curdlan",
+  "job": "gelling agent",
+  "what": "A carbohydrate made by fermenting sugar with bacteria. It sets firmly when heated and gives noodles, fish cakes and tofu products a springy bite."
+ },
+ "E425": {
+  "name": "Konjac",
+  "job": "thickener, gelling agent",
+  "what": "A fibre from the root of an Asian plant, also used to make shirataki noodles. It gives jellies and noodles a firm, springy bite.",
+  "note": "Hong Kong's food regulator says firm konjac jelly can lodge in the throat. In 2025 it announced new rules for mini-cup konjac jelly, starting 1 April 2026.",
+  "source": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsb_202503.html"
+ },
+ "E426": {
+  "name": "Soybean polysaccharide",
+  "job": "stabiliser",
+  "what": "A soluble fibre taken from soya beans. It keeps protein drinks from separating and stops noodles and rice from sticking together."
+ },
+ "E432": {
+  "name": "Polysorbate 20",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and a fatty acid, often from coconut or palm kernel oil. It helps oil and flavourings mix evenly into water."
+ },
+ "E433": {
+  "name": "Polysorbate 80",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and oleic acid, a fatty acid found in many oils. It keeps oil and water mixed, for example in ice cream and sauces."
+ },
+ "E435": {
+  "name": "Polysorbate 60",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and stearic acid, a fatty acid from plant or animal fats. It keeps cakes, creams and toppings smooth and evenly mixed."
+ },
+ "E437": {
+  "name": "Tamarind seed gum",
+  "job": "thickener",
+  "what": "A plant fibre from the seeds inside tamarind pods. It thickens sauces and desserts and helps them stay smooth."
+ },
+ "E440": {
+  "name": "Pectin",
+  "job": "gelling agent",
+  "what": "A fibre found in fruit, usually taken from citrus peel or apple pulp. It makes jam set and gives body to yoghurt drinks."
+ },
+ "E450": {
+  "name": "Diphosphates",
+  "job": "raising agent, stabiliser",
+  "what": "Salts made from phosphoric acid. They help cakes rise, keep processed meat and seafood moist, and stop processed cheese from separating.",
+  "note": "EFSA set a combined intake limit for phosphates in 2019 and estimated that infants, toddlers and children with average intakes may exceed it.",
+  "source": "https://www.efsa.europa.eu/en/press/news/190612"
+ },
+ "E451": {
+  "name": "Triphosphates",
+  "job": "stabiliser, moisture retention",
+  "what": "Salts made from phosphoric acid. They help meat, fish balls and seafood hold water, so they stay juicy and firm.",
+  "note": "EFSA set a combined intake limit for phosphates in 2019 and estimated that infants, toddlers and children with average intakes may exceed it.",
+  "source": "https://www.efsa.europa.eu/en/press/news/190612"
+ },
+ "E452": {
+  "name": "Polyphosphates",
+  "job": "stabiliser, moisture retention",
+  "what": "Long-chain salts made from phosphoric acid. They hold water in meat and seafood, improve noodle texture and keep processed cheese smooth.",
+  "note": "EFSA set a combined intake limit for phosphates in 2019 and estimated that infants, toddlers and children with average intakes may exceed it.",
+  "source": "https://www.efsa.europa.eu/en/press/news/190612"
+ },
+ "E459": {
+  "name": "Beta-cyclodextrin",
+  "job": "flavour carrier, stabiliser",
+  "what": "A ring-shaped sugar molecule made from starch using enzymes. It traps flavours inside the ring so they last longer, and can mask bitter tastes."
+ },
+ "E460": {
+  "name": "Cellulose",
+  "job": "bulking, anti-caking agent",
+  "what": "Plant fibre, usually from wood pulp or cotton. It adds bulk, stops powders and grated cheese from clumping, and holds tablets together."
+ },
+ "E461": {
+  "name": "Methyl cellulose",
+  "job": "thickener, binder",
+  "what": "Plant fibre that has been chemically modified. It firms up when heated, so it helps meat-free patties and fillings hold their shape while cooking."
+ },
+ "E464": {
+  "name": "Hydroxypropyl methyl cellulose",
+  "job": "thickener, stabiliser",
+  "what": "Modified plant fibre, often from wood pulp. It thickens food, helps gluten-free bread hold together and is used for vegetarian capsule shells."
+ },
+ "E466": {
+  "name": "Cellulose gum",
+  "job": "thickener, stabiliser",
+  "what": "Plant fibre from wood pulp or cotton, modified so it dissolves in water. It thickens drinks and sauces and slows ice crystals in ice cream."
+ },
+ "E470a": {
+  "name": "Calcium stearate",
+  "job": "anti-caking agent",
+  "what": "A calcium salt of a fatty acid from plant or animal fats. It keeps powders flowing and stops sweets and tablets from sticking to machines."
+ },
+ "E470b": {
+  "name": "Magnesium stearate",
+  "job": "anti-caking agent",
+  "what": "A magnesium salt of a fatty acid from plant or animal fats. It stops powders, mints and tablets from sticking to machines."
+ },
+ "E471": {
+  "name": "Mono- and diglycerides of fatty acids",
+  "job": "emulsifier",
+  "what": "Made from glycerine and fats, which may come from plants or animals. They keep oil and water mixed and help bread stay soft."
+ },
+ "E472b": {
+  "name": "Lactic acid esters of mono- and diglycerides",
+  "job": "emulsifier",
+  "what": "Made by joining lactic acid to fats from plants or animals. They help whipped toppings and cakes hold air."
+ },
+ "E472c": {
+  "name": "Citric acid esters of mono- and diglycerides",
+  "job": "emulsifier",
+  "what": "Made by joining citric acid to fats from plants or animals. They keep oil and water mixed in margarine, sauces and creamers."
+ },
+ "E472e": {
+  "name": "DATEM",
+  "job": "emulsifier, dough strengthener",
+  "what": "Made from tartaric acid and fats from plants or animals. It strengthens bread dough so loaves rise higher and keep their shape."
+ },
+ "E473": {
+  "name": "Sucrose esters of fatty acids",
+  "job": "emulsifier",
+  "what": "Made by joining table sugar to fats from plants or animals. They keep canned coffee, creamers and baked goods evenly mixed."
+ },
+ "E475": {
+  "name": "Polyglycerol esters of fatty acids",
+  "job": "emulsifier",
+  "what": "Made from linked glycerine units and fats from plants or animals. They help cakes hold air and keep creams and margarine smooth."
+ },
+ "E476": {
+  "name": "Polyglycerol polyricinoleate (PGPR)",
+  "job": "emulsifier",
+  "what": "Made from glycerine and fatty acids, usually from castor oil. It makes melted chocolate flow easily, so makers can use less cocoa butter."
+ },
+ "E477": {
+  "name": "Propylene glycol esters of fatty acids",
+  "job": "emulsifier",
+  "what": "Made by joining propylene glycol to fats from plants or animals. They help cakes and whipped toppings trap air and stay light."
+ },
+ "E481": {
+  "name": "Sodium stearoyl lactylate",
+  "job": "emulsifier, dough strengthener",
+  "what": "Made from lactic acid and stearic acid, which may come from plant or animal fats. It strengthens dough and keeps bread soft for longer."
+ },
+ "E482": {
+  "name": "Calcium stearoyl lactylate",
+  "job": "emulsifier, dough strengthener",
+  "what": "Made from calcium, lactic acid and a fatty acid from plants or animals. It helps bread rise well and stay soft."
+ },
+ "E487": {
+  "name": "Sodium lauryl sulphate",
+  "job": "emulsifier, whipping aid",
+  "what": "A foaming ingredient made from coconut or palm oil or petroleum. In food, small amounts help egg white whip up and powders dissolve."
+ },
+ "E491": {
+  "name": "Sorbitan monostearate",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and a fatty acid from plant or animal fats. It is often used to coat dried yeast and keep it from drying out."
+ },
+ "E492": {
+  "name": "Sorbitan tristearate",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and a fatty acid from plant or animal fats. It slows the white bloom that can form on chocolate coatings."
+ },
+ "E493": {
+  "name": "Sorbitan monolaurate",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and lauric acid, usually from coconut or palm kernel oil. It helps oil and water stay mixed."
+ },
+ "E494": {
+  "name": "Sorbitan monooleate",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and oleic acid, a fatty acid from plant or animal fats. It helps oil and water stay mixed."
+ },
+ "E495": {
+  "name": "Sorbitan monopalmitate",
+  "job": "emulsifier",
+  "what": "Made from sorbitol and palmitic acid, a fatty acid from plant or animal fats. It keeps oily and watery ingredients evenly mixed."
+ },
+ "E500": {
+  "name": "Sodium carbonates (baking soda)",
+  "job": "raising agent",
+  "what": "Mineral salts used in home and factory baking. They release gas bubbles that make cakes and biscuits rise, and can also lower acidity."
+ },
+ "E501": {
+  "name": "Potassium carbonates",
+  "job": "acidity regulator, raising agent",
+  "what": "Mineral salts that are alkaline. They give yellow noodles their springy bite, reduce the sourness of cocoa and help some baked goods rise."
+ },
+ "E503": {
+  "name": "Ammonium carbonates",
+  "job": "raising agent",
+  "what": "A traditional baker's salt that turns into gas in the oven. It makes biscuits and crackers light and crisp."
+ },
+ "E504": {
+  "name": "Magnesium carbonate",
+  "job": "anti-caking agent",
+  "what": "A white mineral powder. It keeps table salt and other powders dry and free-flowing, and can also lower acidity."
+ },
+ "E507": {
+  "name": "Hydrochloric acid",
+  "job": "acidity regulator",
+  "what": "A strong acid, also found in the stomach. Makers use it during processing to adjust acidity or break down proteins and starches."
+ },
+ "E508": {
+  "name": "Potassium chloride",
+  "job": "salt substitute, gelling aid",
+  "what": "A mineral salt with a salty, slightly bitter taste. It replaces some of the sodium in reduced-salt foods and helps some gels set."
+ },
+ "E509": {
+  "name": "Calcium chloride",
+  "job": "firming agent",
+  "what": "A mineral salt. It keeps canned vegetables and pickles firm, and helps milk curdle for cheese and soya milk set into tofu."
+ },
+ "E511": {
+  "name": "Magnesium chloride (nigari)",
+  "job": "firming agent",
+  "what": "A mineral salt, often obtained from seawater. It is a traditional way to set soya milk into tofu."
+ },
+ "E516": {
+  "name": "Calcium sulphate",
+  "job": "firming agent",
+  "what": "A mineral also known as food-grade gypsum. It sets soya milk into soft tofu, adds calcium and helps improve bread dough."
+ },
+ "E517": {
+  "name": "Ammonium sulphate",
+  "job": "yeast food",
+  "what": "A mineral salt that supplies nitrogen. It feeds the yeast in bread dough so the dough rises steadily."
+ },
+ "E518": {
+  "name": "Magnesium sulphate",
+  "job": "firming agent, mineral source",
+  "what": "A mineral salt also known as Epsom salt. It can set tofu, feed yeast in brewing or add minerals to bottled water."
+ },
+ "E522": {
+  "name": "Potassium alum",
+  "job": "firming agent, raising agent",
+  "what": "A mineral salt containing aluminium. It keeps pickles and jellyfish crisp and helps fried dough such as youtiao puff up.",
+  "note": "Hong Kong's food regulator says additives containing aluminium are the major source of aluminium in the diet. FAO/WHO experts set a weekly intake limit in 2011.",
+  "source": "https://www.cfs.gov.hk/english/programme/programme_rafs/files/FAQ_on_Aluminium_in_Food_161116_e.pdf"
+ },
+ "E523": {
+  "name": "Ammonium alum",
+  "job": "raising agent, firming agent",
+  "what": "A mineral salt containing aluminium. It is used in some baking powders and to keep pickled vegetables and seafood firm.",
+  "note": "Hong Kong's food regulator says additives containing aluminium are the major source of aluminium in the diet. FAO/WHO experts set a weekly intake limit in 2011.",
+  "source": "https://www.cfs.gov.hk/english/programme/programme_rafs/files/FAQ_on_Aluminium_in_Food_161116_e.pdf"
+ },
+ "E524": {
+  "name": "Sodium hydroxide",
+  "job": "acidity regulator",
+  "what": "A strong alkali, also called lye. Small amounts reduce acidity, and it gives pretzels their brown crust and helps peel fruit."
+ },
+ "E525": {
+  "name": "Potassium hydroxide",
+  "job": "acidity regulator",
+  "what": "A strong alkali used in small amounts during processing. It lowers acidity, for example when making cocoa powder darker and milder."
+ },
+ "E526": {
+  "name": "Calcium hydroxide",
+  "job": "acidity regulator, firming agent",
+  "what": "A mineral powder made from limestone, also called slaked lime. It sets konjac, firms pickles and is used to treat maize for tortillas."
+ },
+ "E530": {
+  "name": "Magnesium oxide",
+  "job": "anti-caking agent",
+  "what": "A white mineral powder. It keeps powdered foods from clumping and is also used to add magnesium."
+ },
+ "E536": {
+  "name": "Potassium ferrocyanide",
+  "job": "anti-caking agent",
+  "what": "A yellow salt made from iron, potassium, carbon and nitrogen. Tiny amounts in table salt stop the grains from sticking together."
+ },
+ "E541": {
+  "name": "Sodium aluminium phosphate",
+  "job": "raising agent",
+  "what": "A mineral salt containing aluminium. It reacts with baking soda in the oven to make cakes, buns and pancakes rise.",
+  "note": "Hong Kong's food regulator says additives containing aluminium are the major source of aluminium in the diet. FAO/WHO experts set a weekly intake limit in 2011.",
+  "source": "https://www.cfs.gov.hk/english/programme/programme_rafs/files/FAQ_on_Aluminium_in_Food_161116_e.pdf"
+ },
+ "E551": {
+  "name": "Silicon dioxide",
+  "job": "anti-caking agent",
+  "what": "A very fine powder of the same mineral that makes up sand. It absorbs moisture so salt, spices and drink powders stay free-flowing."
+ },
+ "E552": {
+  "name": "Calcium silicate",
+  "job": "anti-caking agent",
+  "what": "A mineral powder made from lime and silica. It soaks up moisture so salt and other powders do not clump."
+ },
+ "E553b": {
+  "name": "Talc",
+  "job": "anti-caking agent",
+  "what": "A soft mineral ground to a fine powder. It stops sweets, chewing gum and rice from sticking together."
+ },
+ "E555": {
+  "name": "Mica",
+  "job": "pearly colour carrier",
+  "what": "A shiny mineral, also called potassium aluminium silicate. It gives a pearly shimmer to cake decorations and sweets."
+ },
+ "E559": {
+  "name": "Kaolin",
+  "job": "anti-caking agent",
+  "what": "A fine white clay, also used to make porcelain. It stops powdered foods from sticking together."
+ },
+ "E570": {
+  "name": "Fatty acids",
+  "job": "coating, anti-caking agent",
+  "what": "The building blocks of fat, such as stearic and palmitic acid, from plants or animals. They stop tablets and sweets from sticking."
+ },
+ "E574": {
+  "name": "Gluconic acid",
+  "job": "acidity regulator",
+  "what": "A mild acid made by fermenting glucose, also found in honey and fruit. It adds a gentle sourness and controls acidity."
+ },
+ "E575": {
+  "name": "Glucono delta-lactone",
+  "job": "acidity regulator, coagulant",
+  "what": "Made by fermenting glucose. It slowly turns into a mild acid, which sets silken tofu and helps some doughs rise."
+ },
+ "E576": {
+  "name": "Sodium gluconate",
+  "job": "stabiliser",
+  "what": "A salt made by fermenting glucose. It binds metals that could spoil colour or flavour, and can soften bitter tastes."
+ },
+ "E620": {
+  "name": "Glutamic acid",
+  "job": "flavour enhancer",
+  "what": "An amino acid found in most proteins, usually made for food by fermentation. It gives a savoury, umami taste."
+ },
+ "E621": {
+  "name": "MSG (monosodium glutamate)",
+  "job": "flavour enhancer",
+  "what": "The sodium salt of an amino acid found in tomatoes and cheese. It is made by fermentation and boosts savoury, umami taste.",
+  "note": "US FDA says it has received reports of headache and nausea after eating foods with MSG, but was never able to confirm that MSG caused them.",
+  "source": "https://www.fda.gov/food/food-additives-petitions/questions-and-answers-monosodium-glutamate-msg"
+ },
+ "E627": {
+  "name": "Disodium guanylate",
+  "job": "flavour enhancer",
+  "what": "A savoury salt made by fermentation or from yeast. It is usually paired with MSG to make umami taste stronger."
+ },
+ "E631": {
+  "name": "Disodium inosinate",
+  "job": "flavour enhancer",
+  "what": "A savoury salt that may be made by fermentation or come from meat or fish. It is usually paired with MSG to strengthen umami taste."
+ },
+ "E635": {
+  "name": "Disodium ribonucleotides",
+  "job": "flavour enhancer",
+  "what": "A mix of two savoury salts, E627 and E631, made by fermentation or from yeast, meat or fish. It strengthens umami taste in snacks and noodles."
+ },
+ "E636": {
+  "name": "Maltol",
+  "job": "flavour enhancer",
+  "what": "A compound found in roasted malt and baked bread, also made in factories. It adds a warm, caramel-like smell and makes foods taste sweeter."
+ },
+ "E637": {
+  "name": "Ethyl maltol",
+  "job": "flavour enhancer",
+  "what": "A factory-made flavouring that smells like candyfloss. It makes sweets, drinks and desserts seem sweeter and fruitier."
+ },
+ "E639": {
+  "name": "Alanine",
+  "job": "flavour enhancer",
+  "what": "An amino acid, one of the building blocks of protein. It adds mild sweetness and rounds off salty or sour tastes in seasonings."
+ },
+ "E640": {
+  "name": "Glycine",
+  "job": "flavour enhancer",
+  "what": "A slightly sweet amino acid, one of the building blocks of protein. It softens salty or bitter tastes and can help ready meals keep longer."
+ },
+ "E641": {
+  "name": "Leucine",
+  "job": "flavour enhancer",
+  "what": "An amino acid, one of the building blocks of protein. It adjusts flavour and also helps tablets hold together."
+ },
+ "E900": {
+  "name": "Dimethylpolysiloxane",
+  "job": "anti-foaming agent",
+  "what": "A food-grade silicone. Tiny amounts in frying oil, jams and drinks stop foam from building up."
+ },
+ "E901": {
+  "name": "Beeswax",
+  "job": "glazing agent",
+  "what": "Wax that honeybees make to build their honeycomb. It gives sweets and fruit a shiny coating and stops them from sticking."
+ },
+ "E903": {
+  "name": "Carnauba wax",
+  "job": "glazing agent",
+  "what": "A hard wax from the leaves of a Brazilian palm tree. It gives sweets, chocolates and fruit a glossy finish."
+ },
+ "E904": {
+  "name": "Shellac",
+  "job": "glazing agent",
+  "what": "A resin made from the secretions of an insect. It gives sweets, chocolates and fruit a shiny coating and keeps moisture out.",
+  "note": "FAO/WHO food additive experts describe it as a resin from lac, the secretion of the insect Laccifer lacca.",
+  "source": "http://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-384.pdf"
+ },
+ "E905": {
+  "name": "Microcrystalline wax",
+  "job": "glazing agent",
+  "what": "A refined wax made from petroleum. It is used in chewing gum and as a thin coating on sweets and some fruit."
+ },
+ "E905b": {
+  "name": "Petroleum jelly",
+  "job": "glazing agent, release agent",
+  "what": "A soft, refined product of crude oil, also called petrolatum. It adds shine or stops food from sticking to equipment."
+ },
+ "E920": {
+  "name": "L-cysteine",
+  "job": "dough conditioner",
+  "what": "An amino acid that may come from feathers, hair or fermentation. It relaxes dough so bread, buns and pastry are easier to shape.",
+  "note": "Food Standards Australia New Zealand says some methods of making it start from feathers or hair, and that it can also be made synthetically.",
+  "source": "https://www.foodstandards.gov.au/sites/default/files/food-standards-code/applications/Documents/A1117%20L-cysteine%20as%20a%20FA%20CFS%20SD1.docx"
+ },
+ "E921": {
+  "name": "L-cystine",
+  "job": "dough conditioner",
+  "what": "An amino acid that may come from feathers, hair or fermentation. It is used to adjust dough or flavour, and in nutrition products."
+ },
+ "E927a": {
+  "name": "Azodicarbonamide",
+  "job": "flour treatment agent",
+  "what": "A factory-made powder added to flour in small amounts. It whitens flour and strengthens dough so bread is lighter.",
+  "note": "Hong Kong's food regulator said in 2014 that the EU, Australia, New Zealand and Singapore did not list it as a food additive, while the US and Canada allowed it.",
+  "source": "https://www.cfs.gov.hk/english/committee/files/TCF_43/TCF43_c_Azodicarbomnamide_e.pdf"
+ },
+ "E941": {
+  "name": "Nitrogen",
+  "job": "packaging gas",
+  "what": "The gas that makes up most of the air around us. It replaces oxygen in packs so crisps and nuts stay fresh and uncrushed."
+ },
+ "E950": {
+  "name": "Acesulfame K",
+  "job": "sweetener",
+  "what": "A factory-made sweetener about 200 times sweeter than sugar, with almost no calories. It is often blended with others in diet drinks.",
+  "note": "WHO's 2023 guideline conditionally recommends against using non-sugar sweeteners for weight control. It does not apply to people who already have diabetes.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline"
+ },
+ "E951": {
+  "name": "Aspartame",
+  "job": "sweetener",
+  "what": "Made from two amino acids, one of which is phenylalanine. It is about 200 times sweeter than sugar, so only a little is needed.",
+  "note": "In 2023 WHO's cancer agency IARC classed aspartame as possibly carcinogenic, on limited evidence. The WHO/FAO expert committee JECFA kept its daily intake limit unchanged.",
+  "source": "https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released"
+ },
+ "E952": {
+  "name": "Cyclamate",
+  "job": "sweetener",
+  "what": "A factory-made sweetener about 30 times sweeter than sugar. It is often mixed with saccharin or other sweeteners in drinks and preserved fruit.",
+  "note": "US FDA prohibits the use of cyclamates in food in the United States (page checked December 2026).",
+  "source": "https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food"
+ },
+ "E953": {
+  "name": "Isomalt",
+  "job": "sweetener, bulking agent",
+  "what": "A sugar alcohol made from beet sugar. It has about half the calories of sugar and is used in sugar-free hard sweets.",
+  "note": "EU rules require foods with more than 10% added sugar alcohols (polyols) to say that excessive consumption may produce laxative effects, according to EFSA.",
+  "source": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+ },
+ "E954": {
+  "name": "Saccharin",
+  "job": "sweetener",
+  "what": "One of the oldest factory-made sweeteners, hundreds of times sweeter than sugar. It gives sweetness with almost no calories.",
+  "note": "In 2024 EFSA raised its daily intake limit and said the bladder tumours once seen in male rats are not relevant to humans.",
+  "source": "https://www.efsa.europa.eu/en/news/saccharin-safety-threshold-increased"
+ },
+ "E955": {
+  "name": "Sucralose",
+  "job": "sweetener",
+  "what": "Made by changing sugar so the body absorbs very little of it. It is about 600 times sweeter than sugar.",
+  "note": "In 2026 EFSA kept its daily intake limit, but said chlorinated compounds forming when people fry or bake with sucralose at home cannot be ruled out.",
+  "source": "https://www.efsa.europa.eu/en/news/efsa-finds-sucralose-safe-when-used-currently-authorised-cannot-confirm-safety-extending-its"
+ },
+ "E957": {
+  "name": "Thaumatin",
+  "job": "sweetener, flavour enhancer",
+  "what": "An intensely sweet protein from the fruit of a West African plant. Tiny amounts sweeten food and mask bitter tastes."
+ },
+ "E958": {
+  "name": "Liquorice sweetener",
+  "job": "sweetener, flavouring",
+  "what": "Comes from the root of a plant used in sweets, herbal drinks and preserved fruit. Its sweet compound is called glycyrrhizin.",
+  "note": "Germany's risk institute BfR says regularly eating large amounts of glycyrrhizin, the sweet compound in liquorice, can raise blood pressure and cause water retention.",
+  "source": "https://www.bfr.bund.de/en/food-safety/health-assessment-of-special-food-groups/selected-foods/health-assessment-of-liquorice/"
+ },
+ "E960": {
+  "name": "Steviol glycosides (stevia)",
+  "job": "sweetener",
+  "what": "Sweet compounds purified from the leaves of a South American plant. They are 200 to 300 times sweeter than sugar, with almost no calories.",
+  "note": "US FDA accepts high-purity steviol glycosides, but does not permit whole stevia leaf or crude stevia extracts to be imported for use as sweeteners.",
+  "source": "https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food"
+ },
+ "E961": {
+  "name": "Neotame",
+  "job": "sweetener",
+  "what": "A factory-made sweetener related to aspartame but thousands of times sweeter than sugar. Only tiny amounts are needed."
+ },
+ "E965": {
+  "name": "Maltitol",
+  "job": "sweetener, bulking agent",
+  "what": "A sugar alcohol made from starch, nearly as sweet as sugar. It is common in sugar-free chocolate, biscuits and sweets.",
+  "note": "EU rules require foods with more than 10% added sugar alcohols (polyols) to say that excessive consumption may produce laxative effects, according to EFSA.",
+  "source": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+ },
+ "E966": {
+  "name": "Lactitol",
+  "job": "sweetener, bulking agent",
+  "what": "A sugar alcohol made from lactose, the sugar in milk. It is less sweet than sugar and is used in sugar-free sweets and baked goods.",
+  "note": "EU rules require foods with more than 10% added sugar alcohols (polyols) to say that excessive consumption may produce laxative effects, according to EFSA.",
+  "source": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+ },
+ "E967": {
+  "name": "Xylitol",
+  "job": "sweetener",
+  "what": "A sugar alcohol made from plant material such as birch wood or corn cobs. It is as sweet as sugar and common in chewing gum.",
+  "note": "US FDA warns that xylitol can be poisonous to dogs.",
+  "source": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+ },
+ "E968": {
+  "name": "Erythritol",
+  "job": "sweetener, bulking agent",
+  "what": "A sugar alcohol made by fermenting glucose. It is a little less sweet than sugar, has almost no calories and feels cool in the mouth.",
+  "note": "In 2023 EFSA set a daily intake limit based on diarrhoea in human studies, and said the EU label warning about laxative effects should stay.",
+  "source": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+ },
+ "E969": {
+  "name": "Advantame",
+  "job": "sweetener",
+  "what": "A factory-made sweetener related to aspartame, about 20,000 times sweeter than sugar. Only traces are needed."
+ },
+ "G-ACID": {
+  "name": "Food acid",
+  "job": "adds sourness",
+  "what": "A group name for sour ingredients such as citric, malic or lactic acid. They add tang and help food keep longer."
+ },
+ "G-ACIDITY": {
+  "name": "Acidity regulator",
+  "job": "controls sourness",
+  "what": "A group name for ingredients that make food more or less sour. They keep the taste steady and can help food last longer."
+ },
+ "G-ALKALI": {
+  "name": "Alkaline salts (kansui)",
+  "job": "noodle texture agent",
+  "what": "Usually a mix of sodium and potassium carbonates. They make yellow noodles and ramen springy and give them their colour."
+ },
+ "G-ALLULOSE": {
+  "name": "Allulose",
+  "job": "low-calorie sweetener",
+  "what": "A rare sugar found in figs and raisins, usually made from corn or fructose. It tastes like sugar but has very few calories."
+ },
+ "G-ANTICAKING": {
+  "name": "Anti-caking agent",
+  "job": "stops clumping",
+  "what": "A group name for fine powders, often minerals. They keep salt, spices and drink mixes loose and easy to pour."
+ },
+ "G-ANTIFOAM": {
+  "name": "Anti-foaming agent",
+  "job": "stops foam",
+  "what": "A group name for ingredients such as silicone or certain oils. They keep bubbles from building up during cooking, frying or bottling."
+ },
+ "G-ANTIOXIDANT": {
+  "name": "Antioxidant",
+  "job": "slows spoilage",
+  "what": "A group name for ingredients such as vitamin C or vitamin E. They stop fats turning stale and cut fruit turning brown."
+ },
+ "G-BITTER": {
+  "name": "Bittering agent",
+  "job": "adds bitterness",
+  "what": "A group name for bitter-tasting ingredients, such as quinine or plant extracts. They balance sweetness in drinks and some sweets."
+ },
+ "G-BLEACH": {
+  "name": "Bleaching agent",
+  "job": "lightens colour",
+  "what": "A group name for ingredients that make food paler, such as sulphites or peroxides. They are used on flour, dried fruit and some vegetables."
+ },
+ "G-CAFFEINE": {
+  "name": "Caffeine",
+  "job": "stimulant, flavouring",
+  "what": "A bitter stimulant found in coffee, tea and cocoa, or made in factories. It is added to energy drinks and colas.",
+  "note": "EFSA's daily intake figure for caffeine from all sources is half as high for pregnant and breastfeeding women as for other adults.",
+  "source": "https://www.efsa.europa.eu/en/topics/topic/caffeine"
+ },
+ "G-CASEINATE": {
+  "name": "Sodium caseinate",
+  "job": "emulsifier, protein source",
+  "what": "A protein taken from cow's milk and treated so it dissolves. It makes coffee creamers and processed meats smooth and creamy."
+ },
+ "G-COLOUR": {
+  "name": "Food colour",
+  "job": "adds colour",
+  "what": "A group name for ingredients that give or restore colour. They may be factory-made or come from plants, minerals or insects.",
+  "note": "The UK requires foods with any of six named artificial colours to carry a warning about possible effects on activity and attention in children.",
+  "source": "https://www.gov.uk/government/publications/food-additives/food-additives"
+ },
+ "G-COLOURFIX": {
+  "name": "Colour fixative",
+  "job": "keeps meat pink",
+  "what": "Usually a nitrite or nitrate salt. It gives ham, bacon and sausages their pink colour and slows the growth of bacteria."
+ },
+ "G-CYCLODEXTRIN": {
+  "name": "Cyclodextrin",
+  "job": "flavour carrier, stabiliser",
+  "what": "Ring-shaped sugar molecules made from starch using enzymes. They hold flavours in place and can mask bitter tastes or smells."
+ },
+ "G-EMULSIFIER": {
+  "name": "Emulsifier",
+  "job": "keeps oil mixed",
+  "what": "A group name for ingredients that stop oil and water separating. Many are made from plant or animal fats, soya or egg."
+ },
+ "G-ENHANCER": {
+  "name": "Flavour enhancer",
+  "job": "boosts taste",
+  "what": "A group name for ingredients such as MSG that make savoury food taste stronger without adding much flavour of their own."
+ },
+ "G-ENZYME": {
+  "name": "Enzymes",
+  "job": "processing aid",
+  "what": "Proteins that speed up changes in food, from microbes, plants or animals. They curdle milk for cheese, soften bread or break down lactose."
+ },
+ "G-FIRMING": {
+  "name": "Coagulant or setting agent",
+  "job": "sets or firms food",
+  "what": "A group name for ingredients, often calcium or magnesium salts, that turn liquids solid. They set soya milk into tofu and firm up konjac."
+ },
+ "G-FLAVOUR": {
+  "name": "Flavouring",
+  "job": "adds flavour",
+  "what": "A blend of taste and smell ingredients, made in factories or taken from foods. Labels often do not list what is in the blend."
+ },
+ "G-FLOURTREAT": {
+  "name": "Flour treatment agent",
+  "job": "improves dough",
+  "what": "A group name for ingredients such as vitamin C or enzymes. Bakers use them so dough handles well and bread rises evenly."
+ },
+ "G-GARDENIARED": {
+  "name": "Gardenia red",
+  "job": "colour",
+  "what": "A red to purple colour made from the fruit of a flowering shrub, using enzymes. It colours sweets, drinks and noodles."
+ },
+ "G-GELLING": {
+  "name": "Gelling agent",
+  "job": "makes food set",
+  "what": "A group name for ingredients such as pectin, agar or gelatine. They turn liquids into jelly, for example in jams and desserts."
+ },
+ "G-GLAZE": {
+  "name": "Glazing agent",
+  "job": "adds shine",
+  "what": "A group name for waxes and resins from plants, insects or petroleum. They give sweets and fruit a shiny, protective coating."
+ },
+ "G-GUMBASE": {
+  "name": "Gum base",
+  "job": "chewy base",
+  "what": "The part of chewing gum that does not dissolve. It is a mix of food-grade rubbers, resins and waxes that keeps gum chewy."
+ },
+ "G-HUMECTANT": {
+  "name": "Humectant",
+  "job": "keeps food moist",
+  "what": "A group name for ingredients such as glycerine or sorbitol that hold on to water. They keep cakes, dried fruit and sweets soft."
+ },
+ "G-LAC": {
+  "name": "Lac colour",
+  "job": "colour",
+  "what": "A red dye taken from the resin made by lac insects. It colours drinks, sweets, jams and processed meats."
+ },
+ "G-MONASCUS": {
+  "name": "Red yeast rice colour",
+  "job": "colour",
+  "what": "A red colour made by growing a mould called Monascus on rice. It is a traditional colouring for char siew, fermented beancurd and sausages.",
+  "note": "Hong Kong's food regulator says red fermented rice can contain monacolin K, identical to the cholesterol drug lovastatin, though food products contain none or only traces.",
+  "source": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_126_01.html"
+ },
+ "G-MONKFRUIT": {
+  "name": "Monk fruit sweetener",
+  "job": "sweetener",
+  "what": "An extract of luo han guo, a small melon grown in southern China. It is 100 to 250 times sweeter than sugar, with almost no calories."
+ },
+ "G-MOULDFRUIT": {
+  "name": "Anti-mould agents for citrus",
+  "job": "stops mould on fruit",
+  "what": "Fungicides put on the peel of oranges, lemons and grapefruit after harvest. They stop the fruit going mouldy during shipping and storage."
+ },
+ "G-PHOSPHATES": {
+  "name": "Phosphates",
+  "job": "stabiliser, moisture retention",
+  "what": "Salts made from phosphoric acid. They keep meat and seafood juicy, help cakes rise and stop processed cheese from separating.",
+  "note": "EFSA set a combined intake limit for phosphates in 2019 and estimated that infants, toddlers and children with average intakes may exceed it.",
+  "source": "https://www.efsa.europa.eu/en/press/news/190612"
+ },
+ "G-POLYLYSINE": {
+  "name": "Polylysine",
+  "job": "preservative",
+  "what": "A chain of the amino acid lysine, made by fermentation. It slows the growth of bacteria in cooked rice, noodles and ready meals."
+ },
+ "G-PRESERVATIVE": {
+  "name": "Preservative",
+  "job": "slows spoilage",
+  "what": "A group name for ingredients such as sorbic or benzoic acid. They slow the growth of mould, yeast and bacteria so food keeps longer."
+ },
+ "G-RAISING": {
+  "name": "Raising agent",
+  "job": "makes baking rise",
+  "what": "Usually baking soda mixed with a mild acid. Together they release gas bubbles that make cakes, buns and biscuits light."
+ },
+ "G-SAFFLOWER": {
+  "name": "Safflower yellow",
+  "job": "colour",
+  "what": "A yellow colour taken from the petals of a thistle-like flower. It colours noodles, drinks, sweets and pickles."
+ },
+ "G-SEASONING": {
+  "name": "Seasoning (amino acids and others)",
+  "job": "boosts savoury taste",
+  "what": "A Japanese-style group name for umami ingredients. It usually means MSG, sometimes with nucleotides, mineral salts or organic acids."
+ },
+ "G-SPICEEXTRACT": {
+  "name": "Spice extract",
+  "job": "adds flavour",
+  "what": "The concentrated taste and smell of spices such as pepper, chilli or ginger. It gives an even flavour without visible bits."
+ },
+ "G-STABILISER": {
+  "name": "Stabiliser",
+  "job": "keeps texture even",
+  "what": "A group name for ingredients, often plant gums, that stop food separating. They keep ice cream, yoghurt and drinks smooth."
+ },
+ "G-STARCH": {
+  "name": "Modified starch",
+  "job": "thickener",
+  "what": "Starch from corn, tapioca, potato or wheat, treated so it copes better with heat, freezing or acid. It thickens sauces, soups and fillings."
+ },
+ "G-SUGARALCOHOLSYRUP": {
+  "name": "Hydrogenated starch syrup",
+  "job": "sweetener, keeps food moist",
+  "what": "A mix of sugar alcohols made from corn, wheat or potato. It is less sweet than sugar and keeps sweets and cakes soft.",
+  "note": "EU rules require foods with more than 10% added sugar alcohols (polyols) to say that excessive consumption may produce laxative effects, according to EFSA.",
+  "source": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+ },
+ "G-SULPHITES": {
+  "name": "Sulphites",
+  "job": "preservative, stops browning",
+  "what": "Sulphur-based salts and gas. They keep dried fruit, wine and peeled vegetables from turning brown or spoiling.",
+  "note": "SFA Singapore lists sulphites at 10 mg/kg or more among the allergens that must be declared in the ingredient list.",
+  "source": "https://www.sfa.gov.sg/food-safety-tips/food-risk-concerns/understanding-food-nutrition-labels-before-purchase"
+ },
+ "G-SWEETENER": {
+  "name": "Sweetener",
+  "job": "adds sweetness",
+  "what": "A group name for ingredients that replace some or all of the sugar. Some have almost no calories, others, such as sorbitol, have fewer than sugar.",
+  "note": "WHO's 2023 guideline conditionally recommends against using non-sugar sweeteners for weight control. It does not cover sugar alcohols or apply to people who already have diabetes.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline"
+ },
+ "G-THICKENER": {
+  "name": "Thickener",
+  "job": "makes food thicker",
+  "what": "A group name for starches and plant gums, such as guar or xanthan. They give sauces, soups and drinks more body."
+ },
+ "G-TREHALOSE": {
+  "name": "Trehalose",
+  "job": "keeps food moist",
+  "what": "A mild sugar found in mushrooms and made from starch. It is less than half as sweet as table sugar and keeps rice cakes and bread soft."
+ },
+ "G-VANILLIN": {
+  "name": "Vanillin",
+  "job": "flavouring",
+  "what": "The main scent compound of vanilla pods, usually made in factories. It gives chocolate, biscuits and ice cream a vanilla taste."
+ },
+ "G-YEASTFOOD": {
+  "name": "Yeast food",
+  "job": "helps dough rise",
+  "what": "A blend of mineral salts and other dough improvers that feeds the yeast. It helps bread rise evenly and stay soft."
+ }
+}

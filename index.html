@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labelkaki: Japanese, Chinese and Korean food labels in plain English</title>
+<meta name="description" content="Take a photo of a food label and get the ingredients in English, with a plain explanation of each additive. Free, no account, and your photo stays on your device.">
+<meta name="theme-color" content="#cfe6f1">
+<meta property="og:title" content="Labelkaki: read the snack label you can't read">
+<meta property="og:description" content="Photograph a Japanese, Chinese or Korean food label and get the ingredients in English. Free, no account.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/">Labelkaki</a><nav><a href="#limits">What it can't do</a><a href="/privacy.html">Privacy</a></nav></header>
+
+<main>
+  <section class="shelf" aria-labelledby="title">
+    <div class="pitch">
+      <h1 id="title">Find out what's in the snack you can't read</h1>
+      <p>Take a photo of the ingredients. You get each one in English, with what every additive is for.</p>
+      <form id="pick">
+        <fieldset class="langs">
+          <legend>Language on the label</legend>
+          <label><input type="radio" name="lang" value="ja" checked><span>Japanese</span></label>
+          <label><input type="radio" name="lang" value="zh"><span>Chinese</span></label>
+          <label><input type="radio" name="lang" value="en"><span>English</span></label>
+          <label><input type="radio" name="lang" value="ko"><span>Korean <small>early version</small></span></label>
+        </fieldset>
+        <p id="koreanNote" class="hint" hidden>Korean often misses ingredients. In our test it read 87% of them, and about 1 in 3 was missing or off in the finished list.</p>
+        <input id="photo" class="hidden" type="file" accept="image/*">
+        <div class="actions">
+          <label class="sticker" for="photo">Add a label photo</label>
+          <button id="sample" type="button" class="plain">Try a sample label</button>
+        </div>
+        <p class="hint">Your photo is read on your device and never uploaded. The first photo also downloads the reader, about 45 MB, so use Wi-Fi if you can.</p>
+      </form>
+    </div>
+    <div class="paper demo" aria-hidden="true">
+      <p class="pair"><span lang="ja">原材料名</span><b>Ingredients</b></p>
+      <p class="pair"><span lang="ja">砂糖</span><b>Sugar</b></p>
+      <p class="pair"><span lang="ja">乳等を主要原料とする食品</span><b>Food made mainly from milk</b></p>
+      <p class="pair"><span lang="ja">乳化剤</span><b>Emulsifier</b><i>keeps oil and water mixed</i></p>
+      <p class="pair"><span lang="ja">香料</span><b>Flavouring</b></p>
+    </div>
+  </section>
+
+  <section id="work" class="work" hidden>
+    <img id="thumb" alt="Your label photo">
+    <div><p id="status" aria-hidden="true"></p><progress id="bar" max="1" value="0"></progress></div>
+  </section>
+
+  <p id="spoken" class="hidden" role="status"></p>
+
+  <section id="problem" class="problem" hidden role="alert"><h2></h2><p></p></section>
+  <section id="result" class="result" hidden tabindex="-1" aria-labelledby="resultTitle"></section>
+
+  <section class="tips">
+    <h2>For a good reading</h2>
+    <ul>
+      <li>Fill the photo with the ingredient list, not the whole pack.</li>
+      <li>Turn the pack until the shine moves off the words.</li>
+      <li>Include the nutrition table if you want the drink grade estimate.</li>
+    </ul>
+  </section>
+
+  <section id="limits" class="limits">
+    <h2>What it can't do</h2>
+    <p><strong>Don't use it for allergies, halal or medical decisions.</strong> It can misread a word, miss an ingredient or skip a warning printed elsewhere on the pack. Ask the maker or the shop when it matters.</p>
+    <p>We tested it on 157 clear label photos with 2,367 ingredients. It read 94% of the names correctly: 98% in English, 96% in Japanese, 95% in Chinese and 87% in Korean.</p>
+    <p>Turning that into a tidy list is harder. In Japanese, Chinese and English, about 1 in 10 ingredients was missing or slightly off, and about 1 in 7 entries shown had a mistake, such as two names run together. That is why the printed words always sit next to the English.</p>
+    <p>There is no health score here. Labels don't say how much of each additive is inside, so a score would be a guess.</p>
+  </section>
+
+  <section class="say">
+    <h2>Tell us what it got wrong</h2>
+    <form id="feedback">
+      <label for="words">What did you expect, and what did you get?</label>
+      <textarea id="words" rows="3" maxlength="1000" required></textarea>
+      <p class="hint">We get only what is in this box when you press send. Leave out names and contact details.</p>
+      <button class="plain" type="submit">Send feedback</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Ingredient names come partly from <a href="https://openfoodfacts.org">Open Food Facts</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Text reading uses <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a> models.</p>
+  <p>Free and open source: <a href="https://github.com/Lagatorase/labelkaki">see the code and the full test results</a>.</p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

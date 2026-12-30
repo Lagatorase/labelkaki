@@ -11,3 +11,6 @@ experiments/**/out/
 experiments/**/browser/public/
 __pycache__/
 data-work/
+public/models/*.onnx
+public/ort/
+notes/

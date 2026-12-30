@@ -1,0 +1,600 @@
+砂糖	Sugar		food
+香料	Flavouring	G-FLAVOUR	additive
+食塩	Salt		food
+国内製造	Made in Japan		note
+調味料	Seasoning	G-SEASONING	additive
+乳化剤	Emulsifier	G-EMULSIFIER	additive
+アミノ酸等	Seasoning (amino acids and others)	G-SEASONING	additive
+大豆	Soybeans		food
+一部に小麦	Contains wheat		note
+小麦粉	Wheat flour		food
+酸味料	Acidulant (sour taste)	G-ACID	additive
+植物油脂	Vegetable oil and fat		food
+乳成分	Milk ingredients		food
+大豆を含む	Contains soy		note
+増粘多糖類	Thickener (plant gums)	G-THICKENER	additive
+増粘剤	Thickener	G-THICKENER	additive
+加工デンプン	Modified starch		additive
+酸化防止剤	Antioxidant	G-ANTIOXIDANT	additive
+着色料	Colouring	G-COLOUR	additive
+小麦	Wheat		food
+pH調整剤	Acidity regulator	G-ACIDITY	additive
+甘味料	Sweetener	G-SWEETENER	sweetener
+香辛料	Spices		food
+鶏肉	Chicken		food
+カラメル色素	Caramel colour	E150	additive
+グリシン	Glycine	E640	additive
+その他	Other		note
+国産	From Japan		note
+ごま	Sesame		food
+Na	Sodium		bad
+ショートニング	Shortening		food
+豚肉	Pork		food
+豚肉を含む	Contains pork		note
+でん粉	Starch		food
+酵素	Enzyme	G-ENZYME	additive
+一部に乳成分	Contains milk		note
+加工でん粉	Modified starch		additive
+ゼラチンを含む	Contains gelatine		note
+カラメル	Caramel colour	E150	additive
+脱脂粉乳	Skimmed milk powder		food
+しょうゆ	Soy sauce		food
+マーガリン	Margarine		food
+香辛料抽出物	Spice extract		additive
+一部に卵	Contains egg		note
+デキストリン	Dextrin		food
+全粉乳	Whole milk powder		food
+ビタミンC	Vitamin C	E300	additive
+キサンタン	Xanthan gum	E415	additive
+トレハロース	Trehalose		additive
+膨張剤	Raising agent	G-RAISING	additive
+水あめ	Starch syrup		food
+安定剤	Stabiliser	G-STABILISER	additive
+乳糖	Lactose (milk sugar)		food
+酒精	Alcohol (ethanol)		additive
+膨脹剤	Raising agent	G-RAISING	additive
+リン酸塩	Phosphates		additive
+りんごを含む	Contains apple		note
+糊料	Thickener	G-THICKENER	additive
+ぶどう糖	Glucose		food
+ソルビット	Sorbitol	E420	sweetener
+酢酸Na	Sodium acetate	E262	additive
+乳等を主要原料とする食品	Food made mainly from milk products		food
+セルロース	Cellulose	E460	additive
+醸造酢	Brewed vinegar		food
+酵母エキス	Yeast extract		food
+植物油	Vegetable oil		food
+牛肉	Beef		food
+カカオマス	Cocoa mass		food
+大豆由来	From soy		note
+醤油	Soy sauce		food
+発色剤	Colour fixative (for cured meat)		additive
+亜硝酸Na	Sodium nitrite	E250	additive
+ステビア	Stevia	E960	sweetener
+イーストフード	Yeast food (dough improver)	G-YEASTFOOD	additive
+パン生地	Bread dough		food
+アミノ酸	Amino acids	G-SEASONING	additive
+カロチノイド	Carotenoid colour	G-COLOUR	additive
+スクラロース	Sucralose	E955	sweetener
+糖類	Sugars		food
+牛乳	Milk		food
+ココアパウダー	Cocoa powder		food
+ビタミンE	Vitamin E	E307	additive
+ココアバター	Cocoa butter		food
+クチナシ	Gardenia colour	G-COLOUR	additive
+水飴	Starch syrup		food
+カゼインNa	Sodium caseinate (milk protein)		additive
+果糖ぶどう糖液糖	Fructose-glucose syrup		food
+パン酵母	Baker's yeast		food
+ゼラチン	Gelatine		food
+寒天	Agar	E406	additive
+たん白加水分解物	Hydrolysed protein		food
+加工澱粉	Modified starch		additive
+鶏肉を含む	Contains chicken		note
+ソルビトール	Sorbitol	E420	sweetener
+salt	Salt		food
+還元水あめ	Reduced starch syrup (sugar alcohol)		sweetener
+乳製品	Dairy products		food
+バター	Butter		food
+アセスルファムK	Acesulfame K	E950	sweetener
+sugar	Sugar		food
+パプリカ色素	Paprika colour	E160c	additive
+りんご	Apple		food
+クリーム	Cream		food
+クチナシ色素	Gardenia colour	G-COLOUR	additive
+野菜	Vegetables		food
+ナチュラルチーズ	Natural cheese		food
+さば	Mackerel		food
+乳成分を含む	Contains milk		note
+カロチノイド色素	Carotenoid colour	G-COLOUR	additive
+保存料	Preservative	G-PRESERVATIVE	additive
+にんにく	Garlic		food
+発酵調味料	Fermented seasoning		food
+みりん	Mirin (sweet rice wine)		food
+紅麹	Red yeast rice		food
+たまねぎ	Onion		food
+トマトペースト	Tomato paste		food
+一部にえび	Contains prawn		note
+PH調整剤	Acidity regulator	G-ACIDITY	additive
+ぶどう糖果糖液糖	Glucose-fructose syrup		food
+ゲル化剤	Gelling agent	G-GELLING	additive
+VC	Vitamin C	E300	additive
+にんじん	Carrot		food
+外国製造	Made outside Japan		note
+唐辛子	Chilli pepper		food
+コーヒー	Coffee		food
+アルギン酸エステル	Propylene glycol alginate	E405	additive
+emulsifier	Emulsifier	G-EMULSIFIER	additive
+チキンエキス	Chicken extract		food
+準チョコレート	Quasi-chocolate (less cocoa)		food
+炭酸Ca	Calcium carbonate	E170	additive
+炭酸	Carbon dioxide (fizz)	E290	additive
+flavoring	Flavouring	G-FLAVOUR	additive
+アーモンド	Almond		food
+酢酸	Acetic acid	E260	additive
+ねぎ	Spring onion		food
+マヨネーズ	Mayonnaise		food
+玉ねぎ	Onion		food
+コーンスターチ	Corn starch		food
+えび	Prawn		food
+生乳	Raw milk		food
+くん液	Liquid smoke		additive
+カロチン色素	Carotene colour	E160a	additive
+米粉	Rice flour		food
+ホエイパウダー	Whey powder		food
+小麦を含む	Contains wheat		note
+植物性たん白	Vegetable protein		food
+じゃがいも	Potato		food
+抹茶	Matcha green tea		food
+パセリ	Parsley		food
+パン粉	Breadcrumbs		food
+キサンタンガム	Xanthan gum	E415	additive
+ビタミンB1	Vitamin B1		nutrient
+カロチン	Carotene	E160a	additive
+かんすい	Alkaline salts (for noodles)	G-ALKALI	additive
+ソルビン酸K	Potassium sorbate	E202	additive
+うるち米	Ordinary non-glutinous rice		food
+酵母エキスパウダー	Yeast extract powder		food
+液卵	Liquid egg		food
+異性化液糖	Isomerised sugar syrup (glucose and fructose)		food
+洋酒	Western-style spirits		food
+麦芽糖	Maltose (malt sugar)		food
+クエン酸	Citric acid	E330	additive
+卵黄	Egg yolk		food
+昆布エキス	Kelp extract		food
+めん	Noodles		food
+いか	Squid		food
+etc	And others		note
+たんぱく加水分解物	Hydrolysed protein		food
+還元水飴	Reduced starch syrup (sugar alcohol)		sweetener
+ナイアシン	Niacin (vitamin B3)		nutrient
+有機酸等	Seasoning (organic acids and others)	G-SEASONING	additive
+チョコレート	Chocolate		food
+イースト	Yeast		food
+vegetable oil	Vegetable oil		food
+トマト	Tomato		food
+発酵風味料	Fermented flavouring		food
+野菜色素	Vegetable colour	G-COLOUR	additive
+クリーミングパウダー	Creamer powder		food
+キャベツ	Cabbage		food
+乳酸Ca	Calcium lactate	E327	additive
+小豆	Adzuki beans		food
+光沢剤	Glazing agent	G-GLAZE	additive
+輸入	Imported		note
+ポークエキス	Pork extract		food
+粉末しょうゆ	Soy sauce powder		food
+香味油	Flavoured oil		food
+重曹	Baking soda	E500	additive
+modified starch	Modified starch		additive
+油脂加工食品	Processed fat and oil product		food
+卵白	Egg white		food
+acidulant	Acidulant (sour taste)	G-ACID	additive
+アスパルテーム	Aspartame	E951	sweetener
+amino acids	Amino acids	G-SEASONING	additive
+中国	China		note
+魚介エキス	Seafood extract		food
+卵を含む	Contains egg		note
+オニオンパウダー	Onion powder		food
+一部に乳成分を含む	Contains milk		note
+小麦全粒粉	Wholewheat flour		food
+ウコン	Turmeric	E100	additive
+B1	Vitamin B1		nutrient
+液全卵	Liquid whole egg		food
+甘草	Liquorice	E958	sweetener
+食物繊維	Dietary fibre		food
+澱粉	Starch		food
+ココア	Cocoa		food
+しょうが	Ginger		food
+コチニール	Cochineal (red colour from insects)	E120	additive
+ごまを含む	Contains sesame		note
+レモン果汁	Lemon juice		food
+こしょう	Pepper		food
+カロテノイド	Carotenoid colour	G-COLOUR	additive
+人参	Carrot		food
+seasoning	Seasoning	G-SEASONING	additive
+ごま油	Sesame oil		food
+加工油脂	Processed fats and oils		food
+L-フェニルアラニン化合物	Contains a source of phenylalanine		note
+B2	Vitamin B2		nutrient
+分別生産流通管理済み	Kept separate from genetically modified crops		note
+キシロース	Xylose		sweetener
+ビタミンB2	Vitamin B2		nutrient
+遺伝子組換えでない	Not genetically modified		note
+食用植物油脂	Edible vegetable oil and fat		food
+VE	Vitamin E	E307	additive
+カレー粉	Curry powder		food
+日本	Japan		note
+かに	Crab		food
+粉末状大豆たん白	Powdered soy protein		food
+グリセリン	Glycerine	E422	additive
+紅花黄	Safflower yellow colour		additive
+オリゴ糖	Oligosaccharides		food
+油脂加工品	Processed fat and oil product		food
+乳たん白	Milk protein		food
+かつおエキス	Bonito extract		food
+加糖練乳	Sweetened condensed milk		food
+さけ	Salmon		food
+Wheat flour	Wheat flour		food
+はちみつ	Honey		food
+葉酸	Folic acid		nutrient
+コーヒー豆	Coffee beans		food
+凝固剤	Setting agent	G-FIRMING	additive
+pH adjuster	Acidity regulator	G-ACIDITY	additive
+落花生	Peanut		food
+ビタミンB6	Vitamin B6		nutrient
+乳由来	From milk		note
+昆布	Kelp (kombu)		food
+アナトー	Annatto colour	E160b	additive
+鶏卵	Chicken egg		food
+一部に大豆を含む	Contains soy		note
+アメリカ	USA		note
+おろしにんにく	Grated garlic		food
+豚脂	Pork fat (lard)		food
+北海道産	From Hokkaido, Japan		note
+ペクチン	Pectin	E440	additive
+カラギナン	Carrageenan	E407	additive
+脱脂濃縮乳	Concentrated skimmed milk		food
+ミックス粉	Flour mix		food
+みそ	Miso		food
+カロテノイド色素	Carotenoid colour	G-COLOUR	additive
+オレンジ	Orange		food
+砂糖類	Sugars		food
+ビーフエキス	Beef extract		food
+生姜	Ginger		food
+パン	Bread		food
+メタリン酸Na	Sodium metaphosphate	E452	additive
+ベーコン	Bacon		food
+アルコール	Alcohol (ethanol)		additive
+塩化K	Potassium chloride	E508	additive
+果糖	Fructose		food
+果実	Fruit		food
+スープ	Soup		food
+プロセスチーズ	Processed cheese		food
+胡椒	Pepper		food
+ソース	Sauce		food
+B6	Vitamin B6		nutrient
+粉末醤油	Soy sauce powder		food
+パントテン酸Ca	Calcium pantothenate (vitamin B5)		nutrient
+のり	Nori seaweed		food
+グァーガム	Guar gum	E412	additive
+チーズ	Cheese		food
+カンゾウ	Liquorice	E958	sweetener
+ポリリン酸Na	Sodium polyphosphate	E452	additive
+antioxidant	Antioxidant	G-ANTIOXIDANT	additive
+トマトケチャップ	Tomato ketchup		food
+もも	Peach or thigh meat		bad
+コーングリッツ	Corn grits		food
+魚醤	Fish sauce		food
+発酵種	Fermented dough starter		food
+食用油脂	Edible fats and oils		food
+wheat flour	Wheat flour		food
+ベニコウジ色素	Red yeast rice colour		additive
+大豆粉	Soy flour		food
+全卵	Whole egg		food
+加糖卵黄	Sweetened egg yolk		food
+シュレッドチーズ	Shredded cheese		food
+ラード	Lard		food
+炭酸カルシウム	Calcium carbonate	E170	additive
+レーズン	Raisins		food
+青1	Brilliant blue (Blue No. 1)	E133	additive
+レモン	Lemon		food
+にんにくペースト	Garlic paste		food
+ショ糖エステル	Sucrose esters of fatty acids	E473	additive
+緑茶	Green tea		food
+牛脂	Beef fat		food
+中国製造	Made in China		note
+魚肉	Fish meat		food
+ガーリックパウダー	Garlic powder		food
+卵白粉	Egg white powder		food
+粉あめ	Powdered starch syrup		food
+Sugar	Sugar		food
+グラニュー糖	Granulated sugar		food
+大豆たん白	Soy protein		food
+パーム油	Palm oil		food
+かつお節エキス	Dried bonito extract		food
+小麦たん白	Wheat protein		food
+乳たんぱく	Milk protein		food
+焼成Ca	Calcined calcium (from shells or bone)		additive
+黄4	Tartrazine (Yellow No. 4)	E102	additive
+魚介類	Fish and shellfish		food
+leavening agent	Raising agent	G-RAISING	additive
+麦芽エキス	Malt extract		food
+アナトー色素	Annatto colour	E160b	additive
+大豆_を含む	Contains soy		bad
+カフェイン	Caffeine		additive
+vitamin C	Vitamin C	E300	additive
+生クリーム	Fresh cream		food
+タイ製造	Made in Thailand		note
+ファットスプレッド	Fat spread (margarine type)		food
+starch	Starch		food
+チキンブイヨン	Chicken bouillon		food
+ビタミンD	Vitamin D		nutrient
+アラビアガム	Gum arabic	E414	additive
+チョコレートコーチング	Chocolate coating		food
+バジル	Basil		food
+環状オリゴ糖	Cyclodextrin		additive
+チアミン	Thiamine (vitamin B1)		nutrient
+グリセリン脂肪酸エステル	Glycerine esters of fatty acids	E471	additive
+未満	Less than		note
+大豆油	Soybean oil		food
+カロテン	Carotene	E160a	additive
+馬鈴薯	Potato		food
+ベーキングパウダー	Baking powder	G-RAISING	additive
+粉末油脂	Powdered fat and oil		food
+ワイン	Wine		food
+レタス	Lettuce		food
+flavorings	Flavourings	G-FLAVOUR	additive
+リゾチーム	Lysozyme (from egg white)	E1105	additive
+乾燥卵白	Dried egg white		food
+コーンフラワー	Fine maize flour		food
+ウスターソース	Worcestershire sauce		food
+国産米使用	Made with Japanese rice		note
+生豆生産国名	Country where the coffee beans were grown		note
+わかめ	Wakame seaweed		food
+大根	Daikon radish		food
+ローズマリー抽出物	Rosemary extract	E392	additive
+spices	Spices		food
+shortening	Shortening		food
+北海道	Hokkaido, Japan		note
+なたね油	Rapeseed oil		food
+赤唐辛子	Red chilli pepper		food
+クリームチーズ	Cream cheese		food
+加エデンプン	Modified starch		bad
+玉葱	Onion		food
+ニュージーランド製造	Made in New Zealand		note
+中国産	From China		note
+調味酢	Seasoned vinegar		food
+を含む	Contains		note
+かつお節	Dried bonito flakes		food
+塩化Mg	Magnesium chloride	E511	additive
+コーン	Sweetcorn		food
+チキンエキスパウダー	Chicken extract powder		food
+シナモン	Cinnamon		food
+醸造調味料	Brewed seasoning		food
+ライ麦粉	Rye flour		food
+ピロリン酸鉄	Ferric pyrophosphate (iron)		nutrient
+一部にゼラチンを含む	Contains gelatine		note
+チャ抽出物	Tea extract		additive
+蛋白加水分解物	Hydrolysed protein		food
+アミノ酸液	Amino acid liquid (from protein)		food
+オリーブ油	Olive oil		food
+粉糖	Icing sugar		food
+亜硫酸塩	Sulphites		additive
+クエン酸Na	Sodium citrate	E331	additive
+国産米	Rice from Japan		food
+米こうじ	Rice koji (malted rice)		food
+かやく	Dried garnish for noodles or rice		food
+モルトエキス	Malt extract		food
+ブロッコリー	Broccoli		food
+清酒	Sake (rice wine)		food
+そば	Buckwheat		food
+たれ	Sauce		food
+ブラックペッパー	Black pepper		food
+一部に_小麦	Contains wheat		bad
+豆腐	Tofu		food
+こんにゃく粉	Konjac flour		food
+油揚げめん	Fried noodles		food
+大豆多糖類	Soybean polysaccharides	E426	additive
+ごぼう	Burdock root		food
+蜂蜜	Honey		food
+砂糖混合異性化液糖	Isomerised sugar syrup mixed with sugar		food
+微粒二酸化ケイ素	Fine silicon dioxide	E551	additive
+白菜	Chinese cabbage		food
+食用加工油脂	Processed edible fats and oils		food
+カロテン色素	Carotene colour	E160a	additive
+ほうれん草	Spinach		food
+いちご	Strawberry		food
+でんぷん	Starch		food
+グリーンリーフ	Green leaf lettuce		food
+ブラジル	Brazil		note
+オーストラリア製造	Made in Australia		note
+ソテーオニオン	Sautéed onion		food
+消泡剤	Anti-foaming agent		additive
+こんぶエキス	Kelp extract		food
+lactose	Lactose (milk sugar)		food
+小麦ふすま	Wheat bran		food
+一部に大豆	Contains soy		note
+クリームパウダー	Cream powder		food
+カラメルソース	Caramel sauce		food
+紅茶	Black tea		food
+thickener	Thickener	G-THICKENER	additive
+マルトデキストリン	Maltodextrin		food
+加工でんぷん	Modified starch		additive
+かつおだし	Bonito stock		food
+漬け原材料	Pickling ingredients		note
+ブドウ糖	Glucose		food
+水溶性食物繊維	Soluble dietary fibre		food
+アメリカ製造	Made in the USA		note
+チーズパウダー	Cheese powder		food
+dextrin	Dextrin		food
+一部に小麦を含む	Contains wheat		note
+クミン	Cumin		food
+sorbitol	Sorbitol	E420	sweetener
+Salt	Salt		food
+もち米	Glutinous rice		food
+香味調味料	Flavoured seasoning		food
+あおさ	Sea lettuce (aosa seaweed)		food
+オニオン	Onion		food
+かぼちゃ	Pumpkin		food
+ココナッツ	Coconut		food
+sweeteners	Sweeteners	G-SWEETENER	sweetener
+小麦たんぱく	Wheat protein		food
+いりごま	Roasted sesame seeds		food
+カナダ	Canada		note
+stabilizer	Stabiliser	G-STABILISER	additive
+かつおぶしエキス	Dried bonito extract		food
+乳化油脂	Emulsified fat and oil		food
+コロンビア	Colombia		note
+しょうがペースト	Ginger paste		food
+砂糖混合ぶどう糖果糖液糖	Glucose-fructose syrup mixed with sugar		food
+だし	Japanese soup stock (dashi)		food
+ホップ	Hops		food
+米みそ	Rice miso		food
+アーモンドペースト	Almond paste		food
+一部に_乳成分	Contains milk		bad
+マルチトール	Maltitol	E965	sweetener
+海苔	Nori seaweed		food
+かつお	Bonito (skipjack tuna)		food
+skimmed milk powder	Skimmed milk powder		food
+ガーリック	Garlic		food
+きくらげ	Wood ear mushroom		food
+難消化性デキストリン	Indigestible dextrin (soluble fibre)		food
+米国産	From the USA		note
+紅花色素	Safflower colour		additive
+微粒酸化ケイ素	Fine silicon dioxide	E551	additive
+アーモンドパウダー	Almond powder		food
+大麦	Barley		food
+caramel color	Caramel colour	E150	additive
+カシューナッツ	Cashew nuts		food
+レシチン	Lecithin	E322	additive
+醤油加工品	Processed soy sauce product		food
+野菜エキス	Vegetable extract		food
+半固体状ドレッシング	Semi-solid dressing (mayonnaise type)		food
+豆板醤	Chilli bean paste (doubanjiang)		food
+卵粉	Egg powder		food
+アメリカ産	From the USA		note
+sodium acetate	Sodium acetate	E262	additive
+cocoa mass	Cocoa mass		food
+漂白剤	Bleaching agent	G-BLEACH	additive
+果汁	Fruit juice		food
+alcohol	Alcohol (ethanol)		additive
+whole milk powder	Whole milk powder		food
+cocoa butter	Cocoa butter		food
+アルギニン	Arginine (amino acid)		additive
+coloring	Colouring	G-COLOUR	additive
+しいたけエキス	Shiitake mushroom extract		food
+米油	Rice bran oil		food
+もち米粉	Glutinous rice flour		food
+オニオンエキス	Onion extract		food
+セロリ	Celery		food
+バターオイル	Butter oil		food
+しいたけ	Shiitake mushroom		food
+玄米粉	Brown rice flour		food
+soy sauce	Soy sauce		food
+ダイズ多糖類	Soybean polysaccharides	E426	additive
+デュラム小麦のセモリナ	Durum wheat semolina		food
+starch syrup	Starch syrup		food
+チャツネ	Chutney		food
+ガーリックペースト	Garlic paste		food
+さばを含む	Contains mackerel		note
+とり肉	Chicken		food
+もやし	Bean sprouts		food
+椎茸	Shiitake mushroom		food
+きな粉	Roasted soybean flour		food
+フラワーペースト	Flour paste (custard-like filling)		food
+sweetener	Sweetener	G-SWEETENER	sweetener
+さつまいも	Sweet potato		food
+発酵調味液	Fermented seasoning liquid		food
+にがり	Nigari (magnesium chloride from seawater)	E511	additive
+マスタード	Mustard		food
+シスチン	Cystine (amino acid)	E921	additive
+cocoa powder	Cocoa powder		food
+外国製造又は国内製造	Made outside Japan or in Japan		note
+食酢	Vinegar		food
+onion	Onion		food
+yeast	Yeast		food
+乳たんぱく質	Milk protein		food
+昆布粉末	Kelp powder		food
+無機塩	Mineral salts	G-SEASONING	additive
+風味調味料	Stock-flavoured seasoning		food
+でん粉分解物	Hydrolysed starch		food
+コチニール色素	Cochineal colour (from insects)	E120	additive
+トマトパウダー	Tomato powder		food
+イヌリン	Inulin (dietary fibre)		food
+たけのこ	Bamboo shoots		food
+かつお節粉末	Dried bonito powder		food
+フラボノイド	Flavonoid colour	G-COLOUR	additive
+チキンエキス調味料	Chicken extract seasoning		food
+揚げ油	Frying oil		food
+麦芽粉末	Malt powder		food
+ガムベース	Chewing gum base		additive
+オーツ麦	Oats		food
+国内産	From Japan		note
+香 料	Flavouring		bad
+豚脂肪	Pork fat		food
+カラメルシロップ	Caramel syrup		food
+黄5	Sunset yellow (Yellow No. 5)	E110	additive
+粒状大豆たん白	Textured soy protein		food
+豆乳クリーム	Soy milk cream		food
+カレーパウダー	Curry powder		food
+液卵白	Liquid egg white		food
+ベトナム	Vietnam		note
+リン酸Ca	Calcium phosphate	E341	additive
+調味エキス	Seasoning extract		food
+粒状植物性たん白	Textured vegetable protein		food
+硫酸Ca	Calcium sulphate	E516	additive
+ホワイトソース	White sauce		food
+ココナッツオイル	Coconut oil		food
+ねりごま	Sesame paste		food
+くるみ	Walnut		food
+国内 製造	Made in Japan		bad
+粉末ソース	Powdered sauce		food
+黒糖	Unrefined brown cane sugar		food
+glucose	Glucose		food
+オイスターソース	Oyster sauce		food
+植物レシチン	Plant lecithin	E322	additive
+だいこん	Daikon radish		food
+caramel	Caramel colour	E150	additive
+濃厚ソース	Thick Japanese-style brown sauce		food
+酵母粉末	Yeast powder		food
+たんぱく質濃縮ホエイパウダー	Whey protein concentrate powder		food
+乾燥たまねぎ	Dried onion		food
+アントシアニン	Anthocyanin colour	E163	additive
+グリセリンエステル	Glycerine esters of fatty acids	E471	additive
+ぶどう	Grape		food
+水酸化Ca	Calcium hydroxide	E526	additive
+砂 糖	Sugar		bad
+いくら	Salmon roe		food
+青のり	Green seaweed flakes (aonori)		food
+肉エキス	Meat extract		food
+液卵黄	Liquid egg yolk		food
+乾燥ポテト	Dried potato		food
+貝Ca	Shell calcium		nutrient
+つぶあん	Chunky sweet red bean paste		food
+ブイヨン	Bouillon		food
+オレガノ	Oregano		food
+ラー油	Chilli oil		food
+オーストラリア	Australia		note
+アルギン酸Na	Sodium alginate	E401	additive
+ハンバーグ	Hamburger steak		food
+発酵バター	Cultured butter		food
+澱粉加工品	Processed starch product		food
+calcium carbonate	Calcium carbonate	E170	additive
+液体調味料	Liquid seasoning		food
+acesulfame K	Acesulfame K	E950	sweetener
+油揚げ	Fried tofu		food
+油脂利用食品	Food made with fats and oils		food
+pork	Pork		food
+pork fat	Pork fat		food
+麦芽	Malt		food
+sucralose	Sucralose	E955	sweetener
+ピーナッツ	Peanut		food
+polysaccharide thickener	Thickener (plant gums)	G-THICKENER	additive
+タイ産	From Thailand		note
+yeast extract	Yeast extract		food
+添付調味料	Seasoning sachet		food
+yeast food	Yeast food (dough improver)	G-YEASTFOOD	additive
+無機塩等	Seasoning (mineral salts and others)	G-SEASONING	additive
+ヤマモモ抽出物	Bayberry extract		additive
+上白糖	Soft white sugar		food
+一部にかに	Contains crab		note
