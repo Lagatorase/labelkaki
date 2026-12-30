@@ -1,6 +1,14 @@
-"""Download a random sample of ingredient label photos from Open Food Facts."""
+"""Pick random ingredient label photos from the Open Food Facts bulk export and download them.
+
+Step 1 reads export rows from stdin and keeps the ones I can use:
+  curl -sL https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz | gzip -dc \\
+    | grep -E 'ingredients_(ja|ko|zh|en)\\.' | python fetch_labels.py filter
+Step 2 draws the sample and downloads the photos:
+  python fetch_labels.py photos
+"""
 import json
 import random
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -8,90 +16,65 @@ from pathlib import Path
 
 import requests
 
-HERE = Path(__file__).parent
-DATA = HERE / "data"
-SEARCH = "https://world.openfoodfacts.org/api/v2/search"
-HEADERS = {"User-Agent": "LabelReaderTest/0.1"}
+DATA = Path(__file__).parent / "data"
 SEED = 20261231
 PER_LANG = 45  # more than I need, because some photos will not be clear
-PAGES = 3
 
-# which countries to search for each language
-SOURCES = {
-    "ja": ["japan"],
-    "ko": ["south-korea"],
-    "zh": ["china", "taiwan", "hong-kong"],
-    "en": ["singapore"],
-}
+# column positions in the export, checked against its header on 31 Dec 2026
+CODE, NAME, COUNTRIES, TEXT, PHOTO = 0, 10, 40, 42, 84
 
 
-def search(lang, country, page):
-    params = {
-        "countries_tags_en": country,
-        "states_tags": "en:ingredients-photo-selected",
-        "fields": f"code,product_name,ingredients_text_{lang},selected_images",
-        "page_size": 100,
-        "page": page,
-    }
-    for attempt in range(4):
-        try:
-            r = requests.get(SEARCH, params=params, headers=HEADERS, timeout=60)
-            if r.ok and "json" in r.headers.get("content-type", ""):
-                return r.json().get("products", [])
-            print(f"  {country} page {page}: http {r.status_code}, waiting", flush=True)
-        except requests.RequestException as e:
-            print(f"  {country} page {page}: {type(e).__name__}, waiting", flush=True)
-        time.sleep(15 * (attempt + 1))
-    return []
-
-
-def photo_url(product, lang):
-    shown = product.get("selected_images", {}).get("ingredients", {}).get("display", {})
-    url = shown.get(lang)
-    # the display size is 400 px, I want the full photo
-    return url.replace(".400.jpg", ".full.jpg") if url else None
+def filter_rows():
+    DATA.mkdir(exist_ok=True)
+    counts = {}
+    with open(DATA / "pool.jsonl", "w", encoding="utf-8") as out:
+        for raw in sys.stdin.buffer:
+            row = raw.decode("utf-8", "replace").rstrip("\n").split("\t")
+            if len(row) <= PHOTO:
+                continue
+            m = re.search(r"ingredients_(ja|ko|zh|en)\.\d+", row[PHOTO])
+            text = row[TEXT].strip()
+            if not m or len(text) < 10:
+                continue
+            lang = m.group(1)
+            if lang == "en" and "en:singapore" not in row[COUNTRIES]:
+                continue  # English labels only count when the product is sold in Singapore
+            url = re.sub(r"\.\d+\.jpg$", ".full.jpg", row[PHOTO])  # full size, not the preview
+            out.write(json.dumps({"id": f"{lang}_{row[CODE]}", "lang": lang, "name": row[NAME],
+                                  "typed": text, "url": url}, ensure_ascii=False) + "\n")
+            counts[lang] = counts.get(lang, 0) + 1
+    print("usable products", counts)
 
 
 def download(item):
     path = DATA / "photos" / f"{item['id']}.jpg"
-    if path.exists():
-        return True
-    try:
-        r = requests.get(item["url"], headers=HEADERS, timeout=60)
-        if r.ok and r.content[:2] == b"\xff\xd8":
-            path.write_bytes(r.content)
+    for wait in (0, 3, 8):
+        if path.exists():
             return True
-    except requests.RequestException:
-        pass
-    return False
+        time.sleep(wait)
+        try:
+            r = requests.get(item["url"], headers={"User-Agent": "LabelReaderTest/0.1"}, timeout=60)
+            if r.ok and r.content[:2] == b"\xff\xd8":
+                path.write_bytes(r.content)
+        except requests.RequestException:
+            pass
+    return path.exists()
 
 
-def main():
+def photos():
     (DATA / "photos").mkdir(parents=True, exist_ok=True)
-    rng = random.Random(SEED)
-    chosen = []
-    for lang in sys.argv[1:] or SOURCES:
-        pool = {}
-        for country in SOURCES[lang]:
-            for page in range(1, PAGES + 1):
-                for p in search(lang, country, page):
-                    text = (p.get(f"ingredients_text_{lang}") or "").strip()
-                    url = photo_url(p, lang)
-                    if url and len(text) >= 15:
-                        pool[p["code"]] = {
-                            "id": f"{lang}_{p['code']}", "lang": lang, "url": url,
-                            "name": p.get("product_name", ""), "typed": text,
-                        }
-                time.sleep(7)  # stay under their search limit
-        items = sorted(pool.values(), key=lambda x: x["id"])
-        rng.shuffle(items)
+    pool = [json.loads(x) for x in open(DATA / "pool.jsonl", encoding="utf-8")]
+    sample = []
+    for lang in ("ja", "ko", "zh", "en"):
+        items = sorted((p for p in pool if p["lang"] == lang), key=lambda p: p["id"])
+        random.Random(f"{SEED}-{lang}").shuffle(items)
+        items = items[:PER_LANG]
         with ThreadPoolExecutor(4) as ex:
-            ok = list(ex.map(download, items[:PER_LANG]))
+            ok = list(ex.map(download, items))
         got = [i for i, good in zip(items, ok) if good]
-        print(f"{lang}: {len(items)} usable, {len(got)} downloaded", flush=True)
-        chosen += got
-    (DATA / "sample.json").write_text(json.dumps(chosen, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("total", len(chosen))
+        print(lang, "picked", len(items), "downloaded", len(got), flush=True)
+        sample += got
+    (DATA / "sample.json").write_text(json.dumps(sample, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-main()
+{"filter": filter_rows, "photos": photos}[sys.argv[1]]()

@@ -36,7 +36,7 @@ The typed Open Food Facts text is often incomplete or wrong, so each clear photo
 - At least 90% of ingredients correct across all clear test photos, and
 - under 15 seconds per photo in a real browser on this PC, after the models have loaded.
 
-If either fails, the project stops here.
+If either fails, I stop building the label scanner and switch to the concert group planner instead (decided before any label was read).
 
 Each language is also reported on its own. If the overall mark passes but one language is under 90%, that language is not advertised as supported at launch.
 
