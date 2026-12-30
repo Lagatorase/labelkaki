@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+dist/
+.wrangler/
+.dev.vars
+.env*
+CLAUDE.md
+.claude/
+experiments/**/data/
+experiments/**/out/
+__pycache__/
