@@ -2,6 +2,8 @@
 
 Take a photo of a Japanese, Chinese or English food label and get the ingredients in plain English, with what each additive is for. Free, no account, and the photo never leaves your device. Korean works too, as an early version.
 
+**Try it: [labelkaki.labelkaki.workers.dev](https://labelkaki.labelkaki.workers.dev)**
+
 *Kaki* is Singlish for a buddy.
 
 <p>

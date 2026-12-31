@@ -1,9 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "labelkaki",
+  "account_id": "a95300ec8e263ffef6a12eeb8dca6b8f",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "dist", "run_worker_first": ["/api/*"] },
-  "d1_databases": [{ "binding": "DB", "database_name": "labelkaki", "database_id": "00000000-0000-0000-0000-000000000000" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "labelkaki", "database_id": "8c98ce70-8ac7-449d-951a-e808c7249ce4" }],
   "observability": { "enabled": false }
 }
