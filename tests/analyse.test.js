@@ -67,3 +67,9 @@ test("names stuck together by an unread comma or slash are separated", () => {
   assert.deepEqual(printed(run("ja", "原材料名 砂糖、食塩乳化剤")), ["砂糖", "食塩", "乳化剤"]);
   assert.ok(printed(run("ja", "原材料名 砂糖、植物油脂、ノ香料")).includes("香料"));
 });
+test("a factory allergy notice is never listed as an ingredient", () => {
+  assert.deepEqual(printed(run("zh", "配料:糖、水、薄荷脂", "生產此食品的廠房亦處理大豆類、奶類及蛋類製品")), ["糖", "水", "薄荷脂"]);
+  assert.deepEqual(printed(run("zh", "配料:糖、水、薄荷脂生產此食品的廠房亦處理大豆類", "奶類及蛋類製品")), ["糖", "水", "薄荷脂"]);
+  assert.deepEqual(printed(run("ja", "原材料名 砂糖、食塩", "同じ工場で卵、乳を含む製品を製造")), ["砂糖", "食塩"]);
+  assert.deepEqual(printed(run("en", "Ingredients: Sugar, Salt.", "Made on a line that also handles milk, soy")), ["Sugar", "Salt"]);
+});

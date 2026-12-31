@@ -8,10 +8,10 @@ const HEADS = {
 };
 // words that open the next part of the label
 const STOPS = {
-  ja: /内容[量総]|固形量|賞味期限|消費期限|保存方法|製造者|販売者|製造所|製造元|輸入者|加工者|加工所|栄養成分|名\s*称|品\s*名|使用上|調理方法|お問い?合|殺菌方法|種類別|アルコール分|召し?上がり|開封[前後]|本品は|本製品|この商品|お客様|TEL|製品に含まれ|アレル[ギゲ]/,
+  ja: /内容[量総]|同[一じ](工場|ライン|設備|製造)|製造(工場|ライン|設備)|固形量|賞味期限|消費期限|保存方法|製造者|販売者|製造所|製造元|輸入者|加工者|加工所|栄養成分|名\s*称|品\s*名|使用上|調理方法|お問い?合|殺菌方法|種類別|アルコール分|召し?上がり|開封[前後]|本品は|本製品|この商品|お客様|TEL|製品に含まれ|アレル[ギゲ]/,
   ko: /내용량|소비기한|유통기한|보관방법|보관상|제조원|제조업소|제조사|제조시설|판매원|유통전문|수입원|포장재질|품목보고|영양정보|영양성분|식품\s?유형|식품의\s?유형|제품명|반품|고객|소비자|[이본]\s?제품은|부정[.·\s]*불량|주의사항|업소명|용기재질|조리방법|알레르기/,
-  zh: /净含量|生产日期|保质期|贮存|储存|贮藏|产品标准|标准(代)?号|执行标准|许可证|生产商|制造商|生产者|地址|电话|致敏|食用方法|饮用方法|营养(?=成分|标签|信息)|營養(?=成分|標示|標籤|資訊)|委托|受托|保存|有效[日期]|製造|內容量|淨重|过敏原|過敏|注意|規格|廠商|服務|进口商|产品类型|产品类别|产品名称|品名|温馨提示|本产品|本產品|食品类别|淨含量|食用建議/,
-  en: /allerg|contains?\s*:|may contain|storage|store (in|at)|best before|nutrition(al)?\s+(facts|information|value|panel)|net (wt|weight|content)|manufactured|product of|imported (by|and)|distributed|directions|keep (in|refrig|cool|away)|expiry|serving s|per serving|packed (by|for)|produced (by|in|for)|made in|warning|for best|customer|shake well|www\.|no artificial|suitable for|instructions/i,
+  zh: /净含量|(生[产產]|加工)(此|本|该|該)|[此本该該](生[产產][线線]|工厂|工廠|[产產]品|食品)|[厂廠]房|生产日期|保质期|贮存|储存|贮藏|产品标准|标准(代)?号|执行标准|许可证|生产商|制造商|生产者|地址|电话|致敏|食用方法|饮用方法|营养(?=成分|标签|信息)|營養(?=成分|標示|標籤|資訊)|委托|受托|保存|有效[日期]|製造|內容量|淨重|过敏原|過敏|注意|規格|廠商|服務|进口商|产品类型|产品类别|产品名称|品名|温馨提示|本产品|本產品|食品类别|淨含量|食用建議/,
+  en: /allerg|(same|shared) (facility|line|equipment)|((made|produced|processed|packed) )?(in|on) (a|the same) (facility|line|factory|plant)|processed in|contains?\s*:|may contain|storage|store (in|at)|best before|nutrition(al)?\s+(facts|information|value|panel)|net (wt|weight|content)|manufactured|product of|imported (by|and)|distributed|directions|keep (in|refrig|cool|away)|expiry|serving s|per serving|packed (by|for)|produced (by|in|for)|made in|warning|for best|customer|shake well|www\.|no artificial|suitable for|instructions/i,
 };
 // words that can also be part of an ingredient, so they only count at the start of a line
 const STARTS = {
