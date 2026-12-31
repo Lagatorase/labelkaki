@@ -1,0 +1,8 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "labelkaki",
+  "account_id": "a95300ec8e263ffef6a12eeb8dca6b8f",
+  "main": "../worker/redirect.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": false }
+}

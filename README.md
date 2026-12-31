@@ -2,7 +2,7 @@
 
 Take a photo of a Japanese, Chinese or English food label and get the ingredients in plain English, with what each additive is for. Free, no account, and the photo never leaves your device. Korean works too, as an early version.
 
-**Try it: [labelkaki.labelkaki.workers.dev](https://labelkaki.labelkaki.workers.dev)**
+**Try it: [labelkaki.pages.dev](https://labelkaki.pages.dev)**
 
 *Kaki* is Singlish for a buddy.
 
@@ -67,7 +67,7 @@ flowchart LR
 4. **Look up** (`src/text/lookup.js`). About 4,400 names. A name made of known parts, like 南瓜粉, is translated part by part and marked as such.
 5. **Grade drinks** (`src/text/nutrition.js`, `grade.js`).
 
-The site is static files on Cloudflare Workers. One small Worker keeps anonymous daily totals and typed feedback in a D1 database.
+The site is static files on Cloudflare Pages. One small function keeps anonymous daily totals and typed feedback in a D1 database.
 
 ## Run it
 
@@ -80,7 +80,7 @@ npm run dev     # http://localhost:5210
 npm test
 ```
 
-To publish your own copy, create a D1 database with `npx wrangler d1 create labelkaki`, put its id in `wrangler.jsonc`, run `npx wrangler d1 execute labelkaki --remote --file worker/schema.sql`, then `npm run deploy`.
+To publish your own copy, run `npx wrangler d1 create labelkaki` and `npx wrangler pages project create labelkaki`, put your database id in `wrangler.jsonc` and your account id in `scripts/deploy.mjs`, run `npx wrangler d1 execute labelkaki --remote --file worker/schema.sql`, then `npm run deploy`.
 
 ## Help fix a name
 
