@@ -7,7 +7,7 @@ Take a photo of a Japanese, Chinese or English food label and get the ingredient
 *Kaki* is Singlish for a buddy.
 
 <p>
-<img src="docs/images/home.jpg" width="250" alt="Home page with language choice and a yellow button to add a label photo">
+<img src="docs/images/home.jpg" width="250" alt="Home page with four snack drawings to choose the label language and a red button to add a photo">
 <img src="docs/images/result.jpg" width="250" alt="Ingredients listed with the Japanese word above its English">
 <img src="docs/images/grade.jpg" width="250" alt="Drink grade estimate with editable sugar and saturated fat">
 </p>

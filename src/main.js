@@ -1,6 +1,7 @@
 import { count, sendFeedback } from "./api.js";
 import { openPhoto, readPhoto, ReadError } from "./reader/client.js";
 import { analyse, loadLanguage } from "./text/analyse.js";
+import { flavour } from "./ui/flavour.js";
 import { showResult } from "./ui/result.js";
 
 const $ = (id) => document.getElementById(id);
@@ -85,7 +86,7 @@ $("sample").addEventListener("click", async () => {
     start(await res.blob(), "ja");
   } catch { problem("download"); }
 });
-const note = () => { $("koreanNote").hidden = lang() !== "ko"; };
+const note = () => { $("koreanNote").hidden = lang() !== "ko"; flavour(lang()); };
 document.querySelectorAll("input[name=lang]").forEach((i) => i.addEventListener("change", note));
 note();
 

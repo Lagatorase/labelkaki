@@ -8,5 +8,7 @@ The code is under the MIT licence in `LICENSE`. These parts have their own.
 | Text finding and reading models | `public/models/` and the release files | Apache License 2.0, from [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) by PaddlePaddle. Not changed. `charsets.json` is mine. |
 | ONNX Runtime Web | `public/ort/` | MIT, Microsoft |
 | M PLUS Rounded 1c | installed from npm | SIL Open Font License 1.1 |
+| Dela Gothic One | installed from npm, and as shapes in `public/packs/` | SIL Open Font License 1.1 |
+| Black Han Sans, ZCOOL QingKe HuangYou | as shapes in `public/packs/` | SIL Open Font License 1.1 |
 
 The label photos used in the test belong to Open Food Facts contributors (CC BY-SA 3.0) and are not included here.

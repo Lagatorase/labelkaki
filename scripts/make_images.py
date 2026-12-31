@@ -1,19 +1,10 @@
-"""Draws the made-up sample label and the picture shown when the site is shared."""
-import io, sys
+"""Draws the made-up sample label. The share picture comes from share.html, see the note inside it."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
 JP = "C:/Windows/Fonts/YuGothM.ttc"
 JPB = "C:/Windows/Fonts/YuGothB.ttc"
-
-def rounded(weight, size):
-    # the site's font is stored compressed, so unpack it in memory first
-    f = TTFont(ROOT / f"node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-latin-{weight}-normal.woff2")
-    f.flavor = None
-    b = io.BytesIO(); f.save(b); b.seek(0)
-    return ImageFont.truetype(b, size)
 
 def sample():
     rows = [("名　　称", ["紅茶飲料"]),
@@ -39,16 +30,4 @@ def sample():
     im = im.rotate(-1.2, expand=True, fillcolor="#8fb3c4", resample=Image.BICUBIC).filter(ImageFilter.GaussianBlur(0.6))
     im.quantize(64).save(ROOT / "public/sample.png", optimize=True)
 
-def share():
-    im = Image.new("RGB", (1200, 630), "#cfe6f1"); d = ImageDraw.Draw(im); ink = "#14305c"
-    d.text((70, 60), "Labelkaki", font=rounded(800, 40), fill=ink)
-    d.multiline_text((70, 150), "Find out what's\nin the snack you\ncan't read", font=rounded(800, 72), fill=ink, spacing=14)
-    d.text((70, 510), "Free, no account. Photos stay on your device.", font=rounded(400, 28), fill=ink)
-    card = Image.new("RGB", (400, 450), "white"); c = ImageDraw.Draw(card)
-    for i, (jp, en) in enumerate([("砂糖", "Sugar"), ("全粉乳", "Whole milk powder"), ("乳化剤", "Emulsifier"), ("香料", "Flavouring")]):
-        c.text((30, 24 + i * 106), jp, font=ImageFont.truetype(JP, 38), fill=ink); c.text((30, 72 + i * 106), en, font=rounded(800, 26), fill=ink)
-        if i: c.line((30, 12 + i * 106, 370, 12 + i * 106), fill="#a9cbdc", width=2)
-    card = card.convert("RGBA").rotate(-3, expand=True, resample=Image.BICUBIC)
-    im.paste(card, (735, 80), card); im.save(ROOT / "public/share.png", optimize=True)
-
-sample(); share()
+sample()
