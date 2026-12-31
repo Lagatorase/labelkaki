@@ -1,15 +1,17 @@
 # Labelkaki
 
-Take a photo of a Japanese, Chinese or English food label and get the ingredients in plain English, with what each additive is for. Free, no account, and the photo never leaves your device. Korean works too, as an early version.
+Take a photo of a Japanese, Chinese or English food label and get the ingredients in plain English, with what each additive is for. Free, no account, and the photo never leaves your device. Korean works too, as a beta.
 
 **Try it: [labelkaki.pages.dev](https://labelkaki.pages.dev)**
 
 *Kaki* is Singlish for a buddy.
 
+<a href="https://labelkaki.pages.dev"><img src="docs/images/desktop.jpg" alt="Labelkaki home page: a drawn pack of Japanese melon soda beside its ingredients in English"></a>
+
 <p>
-<img src="docs/images/home.jpg" width="250" alt="Home page with four snack drawings to choose the label language and a red button to add a photo">
-<img src="docs/images/result.jpg" width="250" alt="Ingredients listed with the Japanese word above its English">
-<img src="docs/images/grade.jpg" width="250" alt="Drink grade estimate with editable sugar and saturated fat">
+<img src="docs/images/home.jpg" width="32%" alt="Phone home page with the same pack, four label languages and a red button to add a photo">
+<img src="docs/images/result.jpg" width="32%" alt="Ingredients listed with the Japanese word above its English">
+<img src="docs/images/grade.jpg" width="32%" alt="Drink grade estimate with editable sugar and saturated fat">
 </p>
 
 ## What it does
